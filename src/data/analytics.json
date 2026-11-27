@@ -1,0 +1,1636 @@
+{
+  "meta": {
+    "source": "YouTube Studio (studio.youtube.com) — 채널 통계 / 콘텐츠 / 대시보드",
+    "collected_at_kst": "2026-11-28T01:45:00+09:00",
+    "collected_by": "Pickle (자동 수집, 채널 소유 계정 로그인 세션)",
+    "signed_in_account": "채널 소유 계정 (로그인 세션)",
+    "reporting_period_ui": "2026-10-30 ~ 2026-11-26 (지난 28일)",
+    "reporting_period_export_filename": "2026-10-30_2026-11-27",
+    "timezone_note": "Studio UI는 KST 기준, 일부 CSV의 게시일은 미국 시간대 기준으로 하루 차이가 날 수 있음. 게시일은 콘텐츠 목록 기준(KST)을 사용.",
+    "note_metric_change": "Studio 공지: 조회수·시청 시간에 TV 공동 시청이 포함되어 최근 수치가 이전보다 높을 수 있음.",
+    "rounding": "5.0만·1.7만·2.5천 같은 값은 Studio 화면 반올림 표기. CSV로 받은 수치는 원값(정수).",
+    "handle_note": "핸들 @KPopPulse_Daily는 작업 지시서 기준 표기. Studio 화면에는 채널명(KPopPulse)과 채널 ID(UC66nGafb-WatQ6am-JhYnSQ)만 확인됨. 공개 채널 페이지는 직접 확인 실패(HTTP 500).",
+    "sum_check": "영상별 views_28d 합계 50,154 (Studio 합계 50,155 — 내보내기 반올림 차이 1). likes_28d 합계 917 = Studio 합계 917.",
+    "raw_exports": "downloads/kpoppulse-studio-exports/ (Studio \"현재 화면 내보내기\" 원본 zip + 압축 해제 csv)",
+    "build_script": "downloads/kpoppulse-studio-exports/csv/build_json.py (이 JSON을 CSV에서 재생성)"
+  },
+  "channel": {
+    "name": "KPopPulse",
+    "channel_id": "UC66nGafb-WatQ6am-JhYnSQ",
+    "handle": "@KPopPulse_Daily",
+    "subscribers_total": 20,
+    "subscribers_change_28d": 19,
+    "monthly_viewers": 15000,
+    "monthly_viewers_display": "1.5만",
+    "content_type": "Shorts 전용 (롱폼 없음)",
+    "shorts_total": 49,
+    "status": "로그인 유지 상태였고 현재 선택된 브랜드 채널도 KPopPulse — 채널 전환 없이 수집.",
+    "achievements": [
+      {
+        "title": "구독자 10명 달성",
+        "achieved_on": "2026-11-28 (대시보드 새 업적 표시)"
+      }
+    ],
+    "alerts": [
+      {
+        "type": "저작권 소유권 주장(클레임)으로 인한 동영상 차단",
+        "severity": "경고 아님 (채널에 영향 없음)",
+        "video_title": "BESTie's 'Love Options' just broke a chart record that took 13 years #Shorts",
+        "blocked_since_kst": "2026-11-19 08:45",
+        "studio_wording": "하나 이상의 소유권 주장으로 인해 동영상이 차단되었습니다. 이는 저작권 위반 경고가 아니며 채널에 영향을 주지 않습니다.",
+        "channel_strikes": 0,
+        "note": "이 동영상은 현재 Shorts 목록(49개)에 나타나지 않음 → 삭제되었거나 목록에서 빠진 상태로 추정(확인된 사실 아님)."
+      }
+    ]
+  },
+  "overview": {
+    "28d": {
+      "views": 50155,
+      "watch_hours": 99.6017,
+      "subscribers_net_change": 19,
+      "avg_view_duration": "0:00:17",
+      "thumbnail_impressions": 81871,
+      "ctr_pct": 1.8,
+      "likes": 917,
+      "engaged_views_display": "1.7만 (약 17,000, 카드 반올림)",
+      "shorts_subscribers_change": 23
+    },
+    "90d": {
+      "views_display": "5.0만",
+      "watch_hours": 99.6,
+      "subscribers_net_change": 19,
+      "note": "채널 데이터가 2026-10-30부터 시작해 90일과 28일 수치가 동일함(채널 개설 직후)."
+    },
+    "last_48h_views_at_collection": 6854,
+    "daily_views": [
+      {
+        "date": "2026-10-30",
+        "views": 1
+      },
+      {
+        "date": "2026-10-31",
+        "views": 4567
+      },
+      {
+        "date": "2026-11-01",
+        "views": 2166
+      },
+      {
+        "date": "2026-11-02",
+        "views": 146
+      },
+      {
+        "date": "2026-11-03",
+        "views": 999
+      },
+      {
+        "date": "2026-11-04",
+        "views": 226
+      },
+      {
+        "date": "2026-11-05",
+        "views": 869
+      },
+      {
+        "date": "2026-11-06",
+        "views": 4154
+      },
+      {
+        "date": "2026-11-07",
+        "views": 3358
+      },
+      {
+        "date": "2026-11-08",
+        "views": 1119
+      },
+      {
+        "date": "2026-11-09",
+        "views": 2646
+      },
+      {
+        "date": "2026-11-10",
+        "views": 1604
+      },
+      {
+        "date": "2026-11-11",
+        "views": 2567
+      },
+      {
+        "date": "2026-11-12",
+        "views": 351
+      },
+      {
+        "date": "2026-11-13",
+        "views": 1328
+      },
+      {
+        "date": "2026-11-14",
+        "views": 652
+      },
+      {
+        "date": "2026-11-15",
+        "views": 1136
+      },
+      {
+        "date": "2026-11-16",
+        "views": 2297
+      },
+      {
+        "date": "2026-11-17",
+        "views": 650
+      },
+      {
+        "date": "2026-11-18",
+        "views": 1283
+      },
+      {
+        "date": "2026-11-19",
+        "views": 1477
+      },
+      {
+        "date": "2026-11-20",
+        "views": 2791
+      },
+      {
+        "date": "2026-11-21",
+        "views": 1195
+      },
+      {
+        "date": "2026-11-22",
+        "views": 2210
+      },
+      {
+        "date": "2026-11-23",
+        "views": 2639
+      },
+      {
+        "date": "2026-11-24",
+        "views": 2025
+      },
+      {
+        "date": "2026-11-25",
+        "views": 1148
+      },
+      {
+        "date": "2026-11-26",
+        "views": 4551
+      }
+    ],
+    "daily_views_sum": 50155
+  },
+  "shorts_analytics": {
+    "viewer_engagement_28d": {
+      "swiped_away_kept_watching": {
+        "계속 시청함_pct": 35.0,
+        "이탈함_pct": 65.0
+      }
+    },
+    "how_viewers_find_shorts_28d": [
+      {
+        "source": "Shorts 피드",
+        "pct": 86.9
+      },
+      {
+        "source": "YouTube 검색",
+        "pct": 12.0
+      },
+      {
+        "source": "기타 YouTube 기능",
+        "pct": 0.7
+      },
+      {
+        "source": "탐색 기능",
+        "pct": 0.3
+      },
+      {
+        "source": "채널 페이지",
+        "pct": 0.1
+      },
+      {
+        "source": "외부",
+        "pct": null
+      }
+    ],
+    "traffic_sources_28d": [
+      {
+        "source": "Shorts 피드",
+        "views": 43580,
+        "watch_hours": 84.5821,
+        "avg_view_duration": "0:00:17",
+        "thumbnail_impressions": null,
+        "ctr_pct": null
+      },
+      {
+        "source": "YouTube 검색",
+        "views": 6016,
+        "watch_hours": 13.3669,
+        "avg_view_duration": "0:00:17",
+        "thumbnail_impressions": 80703,
+        "ctr_pct": 1.75
+      },
+      {
+        "source": "기타 YouTube 기능",
+        "views": 352,
+        "watch_hours": 1.0084,
+        "avg_view_duration": "0:00:15",
+        "thumbnail_impressions": null,
+        "ctr_pct": null
+      },
+      {
+        "source": "탐색 기능",
+        "views": 128,
+        "watch_hours": 0.39,
+        "avg_view_duration": "0:00:23",
+        "thumbnail_impressions": 788,
+        "ctr_pct": 6.6
+      },
+      {
+        "source": "채널 페이지",
+        "views": 47,
+        "watch_hours": 0.1163,
+        "avg_view_duration": "0:00:17",
+        "thumbnail_impressions": 332,
+        "ctr_pct": 1.51
+      },
+      {
+        "source": "외부",
+        "views": 12,
+        "watch_hours": 0.0701,
+        "avg_view_duration": "0:00:25",
+        "thumbnail_impressions": null,
+        "ctr_pct": null
+      },
+      {
+        "source": "해시태그 페이지",
+        "views": 7,
+        "watch_hours": 0.0246,
+        "avg_view_duration": "0:00:12",
+        "thumbnail_impressions": null,
+        "ctr_pct": null
+      },
+      {
+        "source": "재생목록",
+        "views": 6,
+        "watch_hours": 0.0302,
+        "avg_view_duration": "0:00:26",
+        "thumbnail_impressions": 46,
+        "ctr_pct": 2.17
+      },
+      {
+        "source": "사운드 페이지",
+        "views": 3,
+        "watch_hours": 0.0009,
+        "avg_view_duration": null,
+        "thumbnail_impressions": null,
+        "ctr_pct": null
+      },
+      {
+        "source": "직접 입력 또는 알 수 없음",
+        "views": 2,
+        "watch_hours": 0.0039,
+        "avg_view_duration": "0:00:10",
+        "thumbnail_impressions": null,
+        "ctr_pct": null
+      },
+      {
+        "source": "추천 동영상",
+        "views": 1,
+        "watch_hours": 0.0044,
+        "avg_view_duration": "0:00:15",
+        "thumbnail_impressions": 2,
+        "ctr_pct": 0
+      },
+      {
+        "source": "알림",
+        "views": 1,
+        "watch_hours": 0.0014,
+        "avg_view_duration": "0:00:04",
+        "thumbnail_impressions": null,
+        "ctr_pct": null
+      }
+    ]
+  },
+  "audience": {
+    "viewer_behavior_28d": {
+      "신규 시청자_pct": 99.9,
+      "일반 시청자_pct": 0.1,
+      "정기적으로 방문하는 시청자_pct": 0.0
+    },
+    "new_vs_returning_views_28d": [
+      {
+        "segment": "신규 시청자",
+        "thumbnail_impressions": 81037,
+        "ctr_pct": 1.77,
+        "views": 44058,
+        "watch_hours": 85.7474,
+        "avg_view_duration": "0:00:17"
+      },
+      {
+        "segment": "재방문 시청자",
+        "thumbnail_impressions": 834,
+        "ctr_pct": 4.44,
+        "views": 1546,
+        "watch_hours": 2.9355,
+        "avg_view_duration": "0:00:14"
+      }
+    ],
+    "new_vs_returning_note": "내보내기 합계 50,155 중 신규 44,058 + 재방문 1,546 = 45,604 → 4,551건(9.1%)은 분류되지 않은 값으로 남음.",
+    "top_country_share_pct": {
+      "대한민국": 34.1,
+      "미국": 8.0,
+      "인도네시아": 7.3,
+      "일본": 6.5,
+      "필리핀": 4.7
+    },
+    "countries_28d": [
+      {
+        "country": "KR",
+        "views": 17114,
+        "watch_hours": 20.7797,
+        "avg_view_duration": "0:00:15"
+      },
+      {
+        "country": "US",
+        "views": 4013,
+        "watch_hours": 10.822,
+        "avg_view_duration": "0:00:17"
+      },
+      {
+        "country": "ID",
+        "views": 3642,
+        "watch_hours": 6.5344,
+        "avg_view_duration": "0:00:16"
+      },
+      {
+        "country": "JP",
+        "views": 3277,
+        "watch_hours": 7.5458,
+        "avg_view_duration": "0:00:23"
+      },
+      {
+        "country": "PH",
+        "views": 2364,
+        "watch_hours": 6.2169,
+        "avg_view_duration": "0:00:22"
+      },
+      {
+        "country": "IN",
+        "views": 2237,
+        "watch_hours": 5.2384,
+        "avg_view_duration": "0:00:14"
+      },
+      {
+        "country": "MY",
+        "views": 773,
+        "watch_hours": 1.9471,
+        "avg_view_duration": "0:00:17"
+      },
+      {
+        "country": "CA",
+        "views": 618,
+        "watch_hours": 1.7705,
+        "avg_view_duration": "0:00:17"
+      },
+      {
+        "country": "GB",
+        "views": 506,
+        "watch_hours": 1.4947,
+        "avg_view_duration": "0:00:18"
+      },
+      {
+        "country": "DE",
+        "views": 430,
+        "watch_hours": 1.1683,
+        "avg_view_duration": "0:00:16"
+      },
+      {
+        "country": "MX",
+        "views": 366,
+        "watch_hours": 0.4894,
+        "avg_view_duration": "0:00:14"
+      },
+      {
+        "country": "AU",
+        "views": 259,
+        "watch_hours": 0.7415,
+        "avg_view_duration": "0:00:15"
+      },
+      {
+        "country": "SG",
+        "views": 211,
+        "watch_hours": 0.6666,
+        "avg_view_duration": "0:00:17"
+      },
+      {
+        "country": "VN",
+        "views": 186,
+        "watch_hours": 0.2697,
+        "avg_view_duration": "0:00:13"
+      },
+      {
+        "country": "BR",
+        "views": 174,
+        "watch_hours": 0.2187,
+        "avg_view_duration": "0:00:10"
+      },
+      {
+        "country": "TH",
+        "views": 106,
+        "watch_hours": 0.2939,
+        "avg_view_duration": "0:00:16"
+      },
+      {
+        "country": "FR",
+        "views": 96,
+        "watch_hours": 0.255,
+        "avg_view_duration": "0:00:16"
+      },
+      {
+        "country": "ZA",
+        "views": 93,
+        "watch_hours": 0.2619,
+        "avg_view_duration": "0:00:17"
+      },
+      {
+        "country": "NL",
+        "views": 81,
+        "watch_hours": 0.2219,
+        "avg_view_duration": "0:00:16"
+      },
+      {
+        "country": "SE",
+        "views": 50,
+        "watch_hours": 0.1821,
+        "avg_view_duration": "0:00:16"
+      },
+      {
+        "country": "LK",
+        "views": 49,
+        "watch_hours": 0.103,
+        "avg_view_duration": "0:00:14"
+      },
+      {
+        "country": "ES",
+        "views": 45,
+        "watch_hours": 0.1145,
+        "avg_view_duration": "0:00:16"
+      },
+      {
+        "country": "HK",
+        "views": 45,
+        "watch_hours": 0.1991,
+        "avg_view_duration": "0:00:30"
+      },
+      {
+        "country": "TW",
+        "views": 44,
+        "watch_hours": 0.1272,
+        "avg_view_duration": "0:00:17"
+      },
+      {
+        "country": "PK",
+        "views": 41,
+        "watch_hours": 0.1107,
+        "avg_view_duration": "0:00:14"
+      },
+      {
+        "country": "AE",
+        "views": 36,
+        "watch_hours": 0.1344,
+        "avg_view_duration": "0:00:17"
+      },
+      {
+        "country": "FI",
+        "views": 35,
+        "watch_hours": 0.1152,
+        "avg_view_duration": "0:00:18"
+      },
+      {
+        "country": "RU",
+        "views": 32,
+        "watch_hours": 0.1074,
+        "avg_view_duration": "0:00:17"
+      },
+      {
+        "country": "BD",
+        "views": 31,
+        "watch_hours": 0.0468,
+        "avg_view_duration": "0:00:08"
+      },
+      {
+        "country": "IT",
+        "views": 25,
+        "watch_hours": 0.0652,
+        "avg_view_duration": "0:00:16"
+      },
+      {
+        "country": "PL",
+        "views": 23,
+        "watch_hours": 0.0535,
+        "avg_view_duration": "0:00:17"
+      },
+      {
+        "country": "DK",
+        "views": 19,
+        "watch_hours": 0.0591,
+        "avg_view_duration": "0:00:18"
+      },
+      {
+        "country": "CH",
+        "views": 14,
+        "watch_hours": 0.045,
+        "avg_view_duration": "0:00:15"
+      },
+      {
+        "country": "KE",
+        "views": 12,
+        "watch_hours": 0.0514,
+        "avg_view_duration": "0:00:18"
+      },
+      {
+        "country": "AR",
+        "views": 0,
+        "watch_hours": 0,
+        "avg_view_duration": null
+      },
+      {
+        "country": "CO",
+        "views": 0,
+        "watch_hours": 0,
+        "avg_view_duration": null
+      },
+      {
+        "country": "PR",
+        "views": 0,
+        "watch_hours": 0,
+        "avg_view_duration": null
+      },
+      {
+        "country": "PY",
+        "views": 0,
+        "watch_hours": 0,
+        "avg_view_duration": null
+      },
+      {
+        "country": "SA",
+        "views": 0,
+        "watch_hours": 0,
+        "avg_view_duration": null
+      },
+      {
+        "country": "TR",
+        "views": 0,
+        "watch_hours": 0,
+        "avg_view_duration": null
+      },
+      {
+        "country": "VE",
+        "views": 0,
+        "watch_hours": 0,
+        "avg_view_duration": null
+      }
+    ],
+    "age_28d": [
+      {
+        "age_group": "만 13–17세",
+        "views_share_pct": 7.28,
+        "avg_view_duration": "0:00:15",
+        "avg_view_percentage": 42.21,
+        "watch_hours_share_pct": 7.77
+      },
+      {
+        "age_group": "만 18–24세",
+        "views_share_pct": 14.23,
+        "avg_view_duration": "0:00:14",
+        "avg_view_percentage": 36.48,
+        "watch_hours_share_pct": 12.27
+      },
+      {
+        "age_group": "만 25–34세",
+        "views_share_pct": 36.26,
+        "avg_view_duration": "0:00:16",
+        "avg_view_percentage": 39.02,
+        "watch_hours_share_pct": 31.99
+      },
+      {
+        "age_group": "만 35–44세",
+        "views_share_pct": 21.72,
+        "avg_view_duration": "0:00:19",
+        "avg_view_percentage": 47.39,
+        "watch_hours_share_pct": 23.97
+      },
+      {
+        "age_group": "만 45–54세",
+        "views_share_pct": 15.18,
+        "avg_view_duration": "0:00:15",
+        "avg_view_percentage": 39.34,
+        "watch_hours_share_pct": 15.38
+      },
+      {
+        "age_group": "만 55–64세",
+        "views_share_pct": 4.29,
+        "avg_view_duration": "0:00:23",
+        "avg_view_percentage": 60.29,
+        "watch_hours_share_pct": 7
+      },
+      {
+        "age_group": "만 65세 이상",
+        "views_share_pct": 1.05,
+        "avg_view_duration": "0:00:20",
+        "avg_view_percentage": 61.52,
+        "watch_hours_share_pct": 1.62
+      }
+    ],
+    "gender_28d": [
+      {
+        "gender": "여성",
+        "views_share_pct": 64.81,
+        "avg_view_duration": "0:00:17",
+        "avg_view_percentage": 44.09,
+        "watch_hours_share_pct": 67.12
+      },
+      {
+        "gender": "남성",
+        "views_share_pct": 35.19,
+        "avg_view_duration": "0:00:18",
+        "avg_view_percentage": 43.19,
+        "watch_hours_share_pct": 32.88
+      }
+    ],
+    "age_note": "시청자층 탭 카드 표기(반올림)는 13-17 7.8%, 18-24 14.9%, 25-34 35.2%, 35-44 21.9%, 45-54 14.7%, 55-64 4.4%, 65+ 1.1% — 아래 표는 고급 모드 내보내기 정밀값.",
+    "gender_note": "시청자층 탭 카드: 여성 64.5% / 남성 35.6% (반올림) — 아래 표는 내보내기 정밀값.",
+    "device_views_28d": [
+      {
+        "device": "휴대전화",
+        "views": 41477,
+        "pct": 82.7
+      },
+      {
+        "device": "태블릿",
+        "views": 4079,
+        "pct": 8.1
+      },
+      {
+        "device": "컴퓨터",
+        "views": 2972,
+        "pct": 5.9
+      },
+      {
+        "device": "TV",
+        "views": 1588,
+        "pct": 3.2
+      }
+    ],
+    "device_watch_time_pct": {
+      "휴대전화": 76.7,
+      "태블릿": 10.6,
+      "컴퓨터": 6.7,
+      "TV": 5.9,
+      "공동 시청률": 1.49
+    },
+    "unique_reach_28d": 39941,
+    "youtube_product_views_28d": [
+      {
+        "product": "YouTube",
+        "views": 45602
+      },
+      {
+        "product": "YouTube Music",
+        "views": 2
+      }
+    ],
+    "subscription_status_watch_time_pct": {
+      "구독 중": 0.0,
+      "구독 안 함": 100.0
+    },
+    "caption_language_28d": {
+      "자막 없음": 82.8,
+      "영어": 8.0
+    },
+    "when_viewers_are_on_youtube": null,
+    "when_viewers_are_on_youtube_status": "데이터 불충분 (Studio 표시)",
+    "subscribers_with_notifications": null,
+    "subscribers_with_notifications_status": "데이터 불충분 (Studio 표시)",
+    "channels_audience_watches": null,
+    "channels_audience_watches_status": "데이터 불충분 (Studio 표시)",
+    "audience_driving_videos_90d": [
+      {
+        "title": "HYORIN's 'My Santa' is a Christmas carol you won't see coming",
+        "level": "보통"
+      },
+      {
+        "title": "Stray Kids' Chk Chk Boom keeps going viral with fan cams from overseas",
+        "level": "낮음"
+      },
+      {
+        "title": "BTS's 'Dynamite' is still blowing up. Why fans say it's iconic",
+        "level": "낮음"
+      },
+      {
+        "title": "RIIZE X PLAVE 'Lowkey' Collab Drops 11/30, Fans Can't Stop Guessing",
+        "level": "낮음"
+      },
+      {
+        "title": "ZEROBASEONE EMP's 'Run' with Dynamic Duo drops Nov 10",
+        "level": "낮음"
+      }
+    ]
+  },
+  "dashboard": {
+    "latest_short": {
+      "title": "BABYMONSTER's 'DRIP' goes viral overseas as the world tour nears #Shorts",
+      "video_id": "VS-PwlOOpYI",
+      "views": 256,
+      "comments": 0,
+      "likes": 1,
+      "elapsed": "게시 후 1시간 48분",
+      "views_vs_typical": "일반 범위 70~310회, 순위 7/10"
+    },
+    "recent_shorts_performance": [
+      {
+        "title": "RIIZE's 'Impossible' challenge went unhinged, now Japanese idols join in 🔥 #Shorts",
+        "views": 876,
+        "comments": 0,
+        "likes": 12
+      },
+      {
+        "title": "BLACKPINK's 'JUMP' hits Billboard Hot 100 and the world tour fans are going wild #Shorts",
+        "views": 935,
+        "comments": 0,
+        "likes": 16
+      },
+      {
+        "title": "TWICE's Strategy and the North America stadium tour, explained 🔥 #Shorts",
+        "views": 3100,
+        "comments": 0,
+        "likes": 75
+      },
+      {
+        "title": "aespa's 'Whiplash' challenge is going viral worldwide, and the world tour is next #Shorts",
+        "views": 284,
+        "comments": 0,
+        "likes": 3
+      }
+    ],
+    "realtime_top": [
+      {
+        "title": "TWICE's Strategy and the North America stadium tour, explained 🔥 #Shorts",
+        "views_last_48h": 3300
+      },
+      {
+        "title": "BLACKPINK's 'JUMP' hits Billboard Hot 100 and the world tour fans are going wild #Shorts",
+        "views_last_48h": 938
+      },
+      {
+        "title": "RIIZE's 'Impossible' challenge went unhinged, now Japanese idols join in 🔥 #Shorts",
+        "views_last_48h": 881
+      }
+    ],
+    "recent_subscribers": 3
+  },
+  "videos": [
+    {
+      "video_id": "VS-PwlOOpYI",
+      "title": "BABYMONSTER's 'DRIP' goes viral overseas as the world tour nears #Shorts",
+      "url": "https://www.youtube.com/shorts/VS-PwlOOpYI",
+      "published_date_kst": "2026-11-28",
+      "published_date_in_export": null,
+      "visibility": "공개",
+      "duration_sec": null,
+      "views_28d": null,
+      "views_lifetime": 208,
+      "likes_28d": null,
+      "comments": 0,
+      "watch_hours_28d": null,
+      "subscribers_gained_28d": null,
+      "thumbnail_impressions_28d": null,
+      "ctr_pct_28d": null,
+      "note": "게시 1시간여 후(수집 시점)"
+    },
+    {
+      "video_id": "yTPSBqLSPzM",
+      "title": "RIIZE's 'Impossible' challenge went unhinged, now Japanese idols join in 🔥 #Shorts",
+      "url": "https://www.youtube.com/shorts/yTPSBqLSPzM",
+      "published_date_kst": "2026-11-27",
+      "published_date_in_export": "Nov 26, 2026",
+      "visibility": "공개",
+      "duration_sec": 22,
+      "views_28d": 830,
+      "views_lifetime": 876,
+      "likes_28d": 13,
+      "comments": 0,
+      "watch_hours_28d": 0.9519,
+      "subscribers_gained_28d": null,
+      "thumbnail_impressions_28d": 74,
+      "ctr_pct_28d": 1.35
+    },
+    {
+      "video_id": "LDjlRL8QwyU",
+      "title": "ROSÉ's APT. charts on Billboard Hot 100 and fans are going wild 🔥 #Shorts",
+      "url": "https://www.youtube.com/shorts/LDjlRL8QwyU",
+      "published_date_kst": "2026-11-27",
+      "published_date_in_export": null,
+      "visibility": "비공개",
+      "duration_sec": null,
+      "views_28d": null,
+      "views_lifetime": 0,
+      "likes_28d": null,
+      "comments": 0,
+      "watch_hours_28d": null,
+      "subscribers_gained_28d": null,
+      "thumbnail_impressions_28d": null,
+      "ctr_pct_28d": null,
+      "note": "비공개(업로드만 됨)"
+    },
+    {
+      "video_id": "mq_NMQpCins",
+      "title": "TWICE's Strategy and the North America stadium tour, explained 🔥 #Shorts",
+      "url": "https://www.youtube.com/shorts/mq_NMQpCins",
+      "published_date_kst": "2026-11-26",
+      "published_date_in_export": "Nov 26, 2026",
+      "visibility": "공개",
+      "duration_sec": 23,
+      "views_28d": 2581,
+      "views_lifetime": 3141,
+      "likes_28d": 61,
+      "comments": 0,
+      "watch_hours_28d": 7.6372,
+      "subscribers_gained_28d": null,
+      "thumbnail_impressions_28d": 30,
+      "ctr_pct_28d": 13.33
+    },
+    {
+      "video_id": "eq-gsBWa81Y",
+      "title": "aespa's 'Whiplash' challenge is going viral worldwide, and the world tour is next #Shorts",
+      "url": "https://www.youtube.com/shorts/eq-gsBWa81Y",
+      "published_date_kst": "2026-11-26",
+      "published_date_in_export": "Nov 26, 2026",
+      "visibility": "공개",
+      "duration_sec": 22,
+      "views_28d": 211,
+      "views_lifetime": 284,
+      "likes_28d": 2,
+      "comments": 0,
+      "watch_hours_28d": 0.216,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 325,
+      "ctr_pct_28d": 0.31
+    },
+    {
+      "video_id": "JVhQ9lPrALM",
+      "title": "P1Harmony's Killin' Me Good hit Billboard and fans are going unhinged 🔥 #Shorts",
+      "url": "https://www.youtube.com/shorts/JVhQ9lPrALM",
+      "published_date_kst": "2026-11-26",
+      "published_date_in_export": "Nov 25, 2026",
+      "visibility": "공개",
+      "duration_sec": 22,
+      "views_28d": 651,
+      "views_lifetime": 664,
+      "likes_28d": 4,
+      "comments": 0,
+      "watch_hours_28d": 1.9536,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 675,
+      "ctr_pct_28d": 1.78
+    },
+    {
+      "video_id": "6mxi-d056gw",
+      "title": "BLACKPINK's 'JUMP' hits Billboard Hot 100 and the world tour fans are going wild #Shorts",
+      "url": "https://www.youtube.com/shorts/6mxi-d056gw",
+      "published_date_kst": "2026-11-26",
+      "published_date_in_export": "Nov 26, 2026",
+      "visibility": "공개",
+      "duration_sec": 22,
+      "views_28d": 934,
+      "views_lifetime": 935,
+      "likes_28d": 16,
+      "comments": 0,
+      "watch_hours_28d": 2.0397,
+      "subscribers_gained_28d": null,
+      "thumbnail_impressions_28d": 199,
+      "ctr_pct_28d": 1.01
+    },
+    {
+      "video_id": "QpmtgGeyAZo",
+      "title": "HUNTR/X announces 2027 Golden World Tour and fans are losing it #Shorts",
+      "url": "https://www.youtube.com/shorts/QpmtgGeyAZo",
+      "published_date_kst": "2026-11-25",
+      "published_date_in_export": "Nov 25, 2026",
+      "visibility": "공개",
+      "duration_sec": 23,
+      "views_28d": 1303,
+      "views_lifetime": 1283,
+      "likes_28d": 11,
+      "comments": 0,
+      "watch_hours_28d": 1.5756,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 260,
+      "ctr_pct_28d": 2.31
+    },
+    {
+      "video_id": "rDYdmsiaYMg",
+      "title": "ZEROBASEONE's 'Feel the Pop' comeback is coming back in January, and fans are losing it 🔥 #Shorts",
+      "url": "https://www.youtube.com/shorts/rDYdmsiaYMg",
+      "published_date_kst": "2026-11-24",
+      "published_date_in_export": "Nov 23, 2026",
+      "visibility": "공개",
+      "duration_sec": 24,
+      "views_28d": 1057,
+      "views_lifetime": 1054,
+      "likes_28d": 17,
+      "comments": 0,
+      "watch_hours_28d": 1.7088,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 996,
+      "ctr_pct_28d": 3.92
+    },
+    {
+      "video_id": "-L_ZrLqje2A",
+      "title": "TXT's 'Over The Moon' is going viral overseas, and the Lollapalooza buzz is unhinged #Shorts",
+      "url": "https://www.youtube.com/shorts/-L_ZrLqje2A",
+      "published_date_kst": "2026-11-24",
+      "published_date_in_export": "Nov 23, 2026",
+      "visibility": "공개",
+      "duration_sec": 24,
+      "views_28d": 1133,
+      "views_lifetime": 1126,
+      "likes_28d": 35,
+      "comments": 0,
+      "watch_hours_28d": 1.9108,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 249,
+      "ctr_pct_28d": 5.22
+    },
+    {
+      "video_id": "seYCV4_9QK4",
+      "title": "SEVENTEEN's MAESTRO stadium performance is making US fans lose it 🔥 #Shorts",
+      "url": "https://www.youtube.com/shorts/seYCV4_9QK4",
+      "published_date_kst": "2026-11-23",
+      "published_date_in_export": "Nov 22, 2026",
+      "visibility": "공개",
+      "duration_sec": 23,
+      "views_28d": 1349,
+      "views_lifetime": 1343,
+      "likes_28d": 67,
+      "comments": 0,
+      "watch_hours_28d": 2.391,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 1329,
+      "ctr_pct_28d": 1.5
+    },
+    {
+      "video_id": "eRpcnp9NuKc",
+      "title": "Ateez just hit #1 on Billboard 200 for the third time this year and fans are losing it 🔥 #Shorts",
+      "url": "https://www.youtube.com/shorts/eRpcnp9NuKc",
+      "published_date_kst": "2026-11-23",
+      "published_date_in_export": "Nov 23, 2026",
+      "visibility": "공개",
+      "duration_sec": 26,
+      "views_28d": 254,
+      "views_lifetime": 253,
+      "likes_28d": 0,
+      "comments": 0,
+      "watch_hours_28d": 0.2329,
+      "subscribers_gained_28d": 1,
+      "thumbnail_impressions_28d": 88,
+      "ctr_pct_28d": 1.14
+    },
+    {
+      "video_id": "ajw4mi0Oyhw",
+      "title": "ENHYPEN's XO hit Billboard and North America went unhinged, here's why #Shorts",
+      "url": "https://www.youtube.com/shorts/ajw4mi0Oyhw",
+      "published_date_kst": "2026-11-22",
+      "published_date_in_export": "Nov 22, 2026",
+      "visibility": "공개",
+      "duration_sec": 24,
+      "views_28d": 1149,
+      "views_lifetime": 1149,
+      "likes_28d": 17,
+      "comments": 0,
+      "watch_hours_28d": 1.8423,
+      "subscribers_gained_28d": 1,
+      "thumbnail_impressions_28d": 620,
+      "ctr_pct_28d": 0.97
+    },
+    {
+      "video_id": "p6M5-LXoKBw",
+      "title": "Wendy's 'Before Sunrise' teaser just dropped and fans are already losing it 🌅 #Shorts",
+      "url": "https://www.youtube.com/shorts/p6M5-LXoKBw",
+      "published_date_kst": "2026-11-21",
+      "published_date_in_export": "Nov 21, 2026",
+      "visibility": "공개",
+      "duration_sec": 26,
+      "views_28d": 252,
+      "views_lifetime": 255,
+      "likes_28d": 2,
+      "comments": 0,
+      "watch_hours_28d": 0.1948,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 3746,
+      "ctr_pct_28d": 1.04
+    },
+    {
+      "video_id": "gsxV-oYLYFA",
+      "title": "BTS's 'Dynamite' is still blowing up. Why fans say it's iconic 🔥 #Shorts",
+      "url": "https://www.youtube.com/shorts/gsxV-oYLYFA",
+      "published_date_kst": "2026-11-21",
+      "published_date_in_export": "Nov 20, 2026",
+      "visibility": "공개",
+      "duration_sec": 24,
+      "views_28d": 2535,
+      "views_lifetime": 2536,
+      "likes_28d": 116,
+      "comments": 0,
+      "watch_hours_28d": 6.6831,
+      "subscribers_gained_28d": 3,
+      "thumbnail_impressions_28d": 931,
+      "ctr_pct_28d": 1.18
+    },
+    {
+      "video_id": "X4Lbs2-XQCo",
+      "title": "P1Harmony's 'BLOW UP' just hit #1 on Billboard's album sales chart 🔥 #Shorts",
+      "url": "https://www.youtube.com/shorts/X4Lbs2-XQCo",
+      "published_date_kst": "2026-11-21",
+      "published_date_in_export": "Nov 20, 2026",
+      "visibility": "공개",
+      "duration_sec": 25,
+      "views_28d": 1362,
+      "views_lifetime": 1362,
+      "likes_28d": 17,
+      "comments": 0,
+      "watch_hours_28d": 2.1511,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 2293,
+      "ctr_pct_28d": 2.66
+    },
+    {
+      "video_id": "wuBfjuVbexY",
+      "title": "Eve's 'Polaroid' MV teaser just dropped and fans are already obsessed 📸 #Shorts",
+      "url": "https://www.youtube.com/shorts/wuBfjuVbexY",
+      "published_date_kst": "2026-11-20",
+      "published_date_in_export": "Nov 19, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": null,
+      "views_lifetime": 0,
+      "likes_28d": null,
+      "comments": 0,
+      "watch_hours_28d": null,
+      "subscribers_gained_28d": null,
+      "thumbnail_impressions_28d": 11,
+      "ctr_pct_28d": 0,
+      "note": "조회수 0 (노출 11회)"
+    },
+    {
+      "video_id": "q8MBbC8z4sc",
+      "title": "Stray Kids' Chk Chk Boom keeps going viral with fan cams from overseas #Shorts",
+      "url": "https://www.youtube.com/shorts/q8MBbC8z4sc",
+      "published_date_kst": "2026-11-20",
+      "published_date_in_export": "Nov 20, 2026",
+      "visibility": "공개",
+      "duration_sec": 24,
+      "views_28d": 2028,
+      "views_lifetime": 2029,
+      "likes_28d": 105,
+      "comments": 2,
+      "watch_hours_28d": 4.1296,
+      "subscribers_gained_28d": 5,
+      "thumbnail_impressions_28d": 892,
+      "ctr_pct_28d": 1.23
+    },
+    {
+      "video_id": "1cpVba66LRg",
+      "title": "HYORIN's 'My Santa' is a Christmas carol you won't see coming #Shorts",
+      "url": "https://www.youtube.com/shorts/1cpVba66LRg",
+      "published_date_kst": "2026-11-19",
+      "published_date_in_export": "Nov 18, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1287,
+      "views_lifetime": 1290,
+      "likes_28d": 16,
+      "comments": 2,
+      "watch_hours_28d": 3.0003,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 980,
+      "ctr_pct_28d": 2.96
+    },
+    {
+      "video_id": "hb7FVN9wMLM",
+      "title": "NiziU's new song \"/SLASH\" drops 11/16 and the teaser has fans going unhinged #Shorts",
+      "url": "https://www.youtube.com/shorts/hb7FVN9wMLM",
+      "published_date_kst": "2026-11-17",
+      "published_date_in_export": "Nov 16, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1070,
+      "views_lifetime": 1070,
+      "likes_28d": 15,
+      "comments": 0,
+      "watch_hours_28d": 2.3388,
+      "subscribers_gained_28d": 2,
+      "thumbnail_impressions_28d": 146,
+      "ctr_pct_28d": 2.05
+    },
+    {
+      "video_id": "Iaa34xii6Yg",
+      "title": "TWS just won Music Bank #1 with \"Call My Name\" and fans are losing it 🏆 #Shorts",
+      "url": "https://www.youtube.com/shorts/Iaa34xii6Yg",
+      "published_date_kst": "2026-11-17",
+      "published_date_in_export": "Nov 17, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 174,
+      "views_lifetime": 174,
+      "likes_28d": 0,
+      "comments": 0,
+      "watch_hours_28d": 0.1763,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 1225,
+      "ctr_pct_28d": 1.14
+    },
+    {
+      "video_id": "IWeCTGzx-so",
+      "title": "RIIZE X PLAVE 'Lowkey' Collab Drops 11/30, Fans Can't Stop Guessing #Shorts",
+      "url": "https://www.youtube.com/shorts/IWeCTGzx-so",
+      "published_date_kst": "2026-11-17",
+      "published_date_in_export": "Nov 17, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1160,
+      "views_lifetime": 1160,
+      "likes_28d": 10,
+      "comments": 0,
+      "watch_hours_28d": 1.664,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 1363,
+      "ctr_pct_28d": 4.18
+    },
+    {
+      "video_id": "g15-c22vowQ",
+      "title": "TXT's 'Angel Bite' MV teaser just dropped and it's already unhinged 🔥 #Shorts",
+      "url": "https://www.youtube.com/shorts/g15-c22vowQ",
+      "published_date_kst": "2026-11-16",
+      "published_date_in_export": "Nov 15, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 255,
+      "views_lifetime": 255,
+      "likes_28d": 4,
+      "comments": 0,
+      "watch_hours_28d": 0.2771,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 1088,
+      "ctr_pct_28d": 0.46
+    },
+    {
+      "video_id": "XV3MIG-CekI",
+      "title": "AMPERS&ONE drops 2nd 'King's Way' MV teaser and it looks jaw-dropping already #Shorts",
+      "url": "https://www.youtube.com/shorts/XV3MIG-CekI",
+      "published_date_kst": "2026-11-15",
+      "published_date_in_export": "Nov 15, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1095,
+      "views_lifetime": 1095,
+      "likes_28d": 14,
+      "comments": 1,
+      "watch_hours_28d": 1.5794,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 3923,
+      "ctr_pct_28d": 1.96
+    },
+    {
+      "video_id": "GGhsmbf5FdI",
+      "title": "ENHYPEN's 'I Want You' MV Teaser Just Dropped, Here's What We Spotted 👀 #Shorts",
+      "url": "https://www.youtube.com/shorts/GGhsmbf5FdI",
+      "published_date_kst": "2026-11-15",
+      "published_date_in_export": "Nov 14, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 858,
+      "views_lifetime": 858,
+      "likes_28d": 24,
+      "comments": 0,
+      "watch_hours_28d": 1.5905,
+      "subscribers_gained_28d": 2,
+      "thumbnail_impressions_28d": 960,
+      "ctr_pct_28d": 0.42
+    },
+    {
+      "video_id": "TQtPbqwP0BE",
+      "title": "TOMORROW X TOGETHER's 'Angel Bite' teaser left fans speechless #Shorts",
+      "url": "https://www.youtube.com/shorts/TQtPbqwP0BE",
+      "published_date_kst": "2026-11-14",
+      "published_date_in_export": "Nov 13, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1301,
+      "views_lifetime": 1301,
+      "likes_28d": 16,
+      "comments": 2,
+      "watch_hours_28d": 2.0752,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 1816,
+      "ctr_pct_28d": 1.49
+    },
+    {
+      "video_id": "PYaZSx6IYUQ",
+      "title": "BLACKPINK's Jisoo Just Dropped MV Behind-the-Scenes Photos for \"Ad\" 👀 #Shorts",
+      "url": "https://www.youtube.com/shorts/PYaZSx6IYUQ",
+      "published_date_kst": "2026-11-13",
+      "published_date_in_export": "Nov 12, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 0,
+      "views_lifetime": 0,
+      "likes_28d": 0,
+      "comments": 0,
+      "watch_hours_28d": 0,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 17,
+      "ctr_pct_28d": 0,
+      "note": "조회수 0 (노출 17회, CTR 0%)"
+    },
+    {
+      "video_id": "XJtOscn1YUM",
+      "title": "Dynamic Duo confirms comeback with '하라는 랩' on the 16th, what's the story? #Shorts",
+      "url": "https://www.youtube.com/shorts/XJtOscn1YUM",
+      "published_date_kst": "2026-11-12",
+      "published_date_in_export": "Nov 11, 2026",
+      "visibility": "공개",
+      "duration_sec": 49,
+      "views_28d": 1244,
+      "views_lifetime": 1244,
+      "likes_28d": 3,
+      "comments": 0,
+      "watch_hours_28d": 1.8759,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 865,
+      "ctr_pct_28d": 3.93
+    },
+    {
+      "video_id": "2bMJr9UKwAg",
+      "title": "Dragon Pony's \"Calling back\" is going viral, and the vocal challenge is why 🎤 #Shorts",
+      "url": "https://www.youtube.com/shorts/2bMJr9UKwAg",
+      "published_date_kst": "2026-11-12",
+      "published_date_in_export": "Nov 11, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1042,
+      "views_lifetime": 1042,
+      "likes_28d": 10,
+      "comments": 0,
+      "watch_hours_28d": 1.2029,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 418,
+      "ctr_pct_28d": 3.35
+    },
+    {
+      "video_id": "8iLNonx2yHI",
+      "title": "BTS 'SWIM' Becomes the First K-pop Song on Apple Music's 2026 Best Songs List #Shorts",
+      "url": "https://www.youtube.com/shorts/8iLNonx2yHI",
+      "published_date_kst": "2026-11-11",
+      "published_date_in_export": "Nov 11, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1372,
+      "views_lifetime": 1372,
+      "likes_28d": 17,
+      "comments": 0,
+      "watch_hours_28d": 4.2959,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 3620,
+      "ctr_pct_28d": 0.39
+    },
+    {
+      "video_id": "n7QR-XAg774",
+      "title": "ZEROBASEONE EMP's 'Run' with Dynamic Duo drops Nov 10 🔥 #Shorts",
+      "url": "https://www.youtube.com/shorts/n7QR-XAg774",
+      "published_date_kst": "2026-11-10",
+      "published_date_in_export": "Nov 10, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1270,
+      "views_lifetime": 1270,
+      "likes_28d": 10,
+      "comments": 0,
+      "watch_hours_28d": 3.4704,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 937,
+      "ctr_pct_28d": 2.77
+    },
+    {
+      "video_id": "aamPQdEHnDI",
+      "title": "D.O. Teases 'Darling' at Midnight: First Teaser Is Here, Single Drops This Week #Shorts",
+      "url": "https://www.youtube.com/shorts/aamPQdEHnDI",
+      "published_date_kst": "2026-11-10",
+      "published_date_in_export": "Nov 9, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1399,
+      "views_lifetime": 1400,
+      "likes_28d": 33,
+      "comments": 2,
+      "watch_hours_28d": 3.0375,
+      "subscribers_gained_28d": 1,
+      "thumbnail_impressions_28d": 4714,
+      "ctr_pct_28d": 5.01
+    },
+    {
+      "video_id": "x25Nqo8l_lY",
+      "title": "ILLIT's 'You're Under Arrest' Just Won Music Bank #1 — Here's Why Fans Can't Stop Watching #Shorts",
+      "url": "https://www.youtube.com/shorts/x25Nqo8l_lY",
+      "published_date_kst": "2026-11-09",
+      "published_date_in_export": "Nov 8, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1098,
+      "views_lifetime": 1098,
+      "likes_28d": 10,
+      "comments": 0,
+      "watch_hours_28d": 1.8244,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 676,
+      "ctr_pct_28d": 1.04
+    },
+    {
+      "video_id": "dL14mcoCoVw",
+      "title": "IVE Yujin's Ex... Wait, Leeseo? Fans Divided Over Her ATEEZ 'San' Dance Cover #Shorts",
+      "url": "https://www.youtube.com/shorts/dL14mcoCoVw",
+      "published_date_kst": "2026-11-08",
+      "published_date_in_export": "Nov 8, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1261,
+      "views_lifetime": 1261,
+      "likes_28d": 7,
+      "comments": 0,
+      "watch_hours_28d": 1.3126,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 480,
+      "ctr_pct_28d": 2.08
+    },
+    {
+      "video_id": "LEaP_taVtPU",
+      "title": "SB19 covered K/DA's 'Firestarter' and dropped it early on Instagram, the official release #Shorts",
+      "url": "https://www.youtube.com/shorts/LEaP_taVtPU",
+      "published_date_kst": "2026-11-08",
+      "published_date_in_export": "Nov 8, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1831,
+      "views_lifetime": 1831,
+      "likes_28d": 8,
+      "comments": 0,
+      "watch_hours_28d": 3.8517,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 10500,
+      "ctr_pct_28d": 1.7
+    },
+    {
+      "video_id": "uyT-09fosRY",
+      "title": "RIIZE's new Japanese single 'Merry Kiss' just dropped, and the vibe is unreal 🎄 #Shorts",
+      "url": "https://www.youtube.com/shorts/uyT-09fosRY",
+      "published_date_kst": "2026-11-07",
+      "published_date_in_export": "Nov 7, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 848,
+      "views_lifetime": 848,
+      "likes_28d": 5,
+      "comments": 0,
+      "watch_hours_28d": 1.15,
+      "subscribers_gained_28d": 3,
+      "thumbnail_impressions_28d": 6395,
+      "ctr_pct_28d": 0.08
+    },
+    {
+      "video_id": "fRkN6Sr6Feg",
+      "title": "Choi Kang-changmin's 'All of My Life' Vocal Challenge Is Going Viral 🎤 #Shorts",
+      "url": "https://www.youtube.com/shorts/fRkN6Sr6Feg",
+      "published_date_kst": "2026-11-07",
+      "published_date_in_export": "Nov 7, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1239,
+      "views_lifetime": 1239,
+      "likes_28d": 15,
+      "comments": 0,
+      "watch_hours_28d": 2.9122,
+      "subscribers_gained_28d": 2,
+      "thumbnail_impressions_28d": 296,
+      "ctr_pct_28d": 2.7
+    },
+    {
+      "video_id": "-1oRCHuJz2k",
+      "title": "NCT DREAM Boogie Woogie Teaser Hid This Wild Detail #Shorts",
+      "url": "https://www.youtube.com/shorts/-1oRCHuJz2k",
+      "published_date_kst": "2026-11-07",
+      "published_date_in_export": "Nov 7, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1318,
+      "views_lifetime": 1318,
+      "likes_28d": 44,
+      "comments": 0,
+      "watch_hours_28d": 2.0737,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 3631,
+      "ctr_pct_28d": 0.94
+    },
+    {
+      "video_id": "fw3L_uq1fW4",
+      "title": "Nayeon NA-sty Intro Film: The Detail Everyone Missed #Shorts",
+      "url": "https://www.youtube.com/shorts/fw3L_uq1fW4",
+      "published_date_kst": "2026-11-06",
+      "published_date_in_export": "Nov 6, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1587,
+      "views_lifetime": 1587,
+      "likes_28d": 19,
+      "comments": 0,
+      "watch_hours_28d": 4.46,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 4166,
+      "ctr_pct_28d": 2.64
+    },
+    {
+      "video_id": "a-sUS2t9gWQ",
+      "title": "UNCHILD's TiNG TiNG Comeback Has a Detail You Missed #Shorts",
+      "url": "https://www.youtube.com/shorts/a-sUS2t9gWQ",
+      "published_date_kst": "2026-11-06",
+      "published_date_in_export": "Nov 5, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1156,
+      "views_lifetime": 1156,
+      "likes_28d": 17,
+      "comments": 1,
+      "watch_hours_28d": 3.1722,
+      "subscribers_gained_28d": 1,
+      "thumbnail_impressions_28d": 1235,
+      "ctr_pct_28d": 0.4
+    },
+    {
+      "video_id": "PQzbu6wPAJs",
+      "title": "Mark's Happiest MV Teaser Hides a Detail You Missed #Shorts",
+      "url": "https://www.youtube.com/shorts/PQzbu6wPAJs",
+      "published_date_kst": "2026-11-05",
+      "published_date_in_export": "Nov 5, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 417,
+      "views_lifetime": 417,
+      "likes_28d": 0,
+      "comments": 0,
+      "watch_hours_28d": 0.346,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 1816,
+      "ctr_pct_28d": 1.38
+    },
+    {
+      "video_id": "9_go_g5ynfY",
+      "title": "AND2BLE's French Kissing Debut Stage Has a Detail You Missed #Shorts",
+      "url": "https://www.youtube.com/shorts/9_go_g5ynfY",
+      "published_date_kst": "2026-11-04",
+      "published_date_in_export": "Nov 3, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 662,
+      "views_lifetime": 662,
+      "likes_28d": 17,
+      "comments": 0,
+      "watch_hours_28d": 1.2699,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 4667,
+      "ctr_pct_28d": 0.49
+    },
+    {
+      "video_id": "EsP4oV8QPDY",
+      "title": "RESCENE With Comeback: The Hidden Bunny Detail You Missed #Shorts",
+      "url": "https://www.youtube.com/shorts/EsP4oV8QPDY",
+      "published_date_kst": "2026-11-03",
+      "published_date_in_export": "Nov 3, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 433,
+      "views_lifetime": 433,
+      "likes_28d": 13,
+      "comments": 0,
+      "watch_hours_28d": 1.2178,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 733,
+      "ctr_pct_28d": 1.36
+    },
+    {
+      "video_id": "oPsrmONeGwg",
+      "title": "Nmixx Birthday Wish Music Bank Stage Detail You Missed #Shorts",
+      "url": "https://www.youtube.com/shorts/oPsrmONeGwg",
+      "published_date_kst": "2026-11-02",
+      "published_date_in_export": "Nov 2, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1396,
+      "views_lifetime": 1396,
+      "likes_28d": 31,
+      "comments": 0,
+      "watch_hours_28d": 3.9916,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 2726,
+      "ctr_pct_28d": 1.32
+    },
+    {
+      "video_id": "M4lt1wBZf70",
+      "title": "Plave's Star Trace Stage Had a Detail You Missed #Shorts",
+      "url": "https://www.youtube.com/shorts/M4lt1wBZf70",
+      "published_date_kst": "2026-11-02",
+      "published_date_in_export": "Nov 2, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 418,
+      "views_lifetime": 419,
+      "likes_28d": 20,
+      "comments": 2,
+      "watch_hours_28d": 1.1641,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 1181,
+      "ctr_pct_28d": 2.37
+    },
+    {
+      "video_id": "xPyGBM5f65U",
+      "title": "IVE Looks Can Kill: The Stage Detail You Missed #Shorts",
+      "url": "https://www.youtube.com/shorts/xPyGBM5f65U",
+      "published_date_kst": "2026-11-01",
+      "published_date_in_export": "Oct 31, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1260,
+      "views_lifetime": 1260,
+      "likes_28d": 7,
+      "comments": 0,
+      "watch_hours_28d": 2.2931,
+      "subscribers_gained_28d": 1,
+      "thumbnail_impressions_28d": 411,
+      "ctr_pct_28d": 1.46
+    },
+    {
+      "video_id": "grufbNmsaZI",
+      "title": "A2O LITE's NEON Inkigayo Win: Did You Catch This? #Shorts",
+      "url": "https://www.youtube.com/shorts/grufbNmsaZI",
+      "published_date_kst": "2026-11-01",
+      "published_date_in_export": "Oct 31, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1486,
+      "views_lifetime": 1486,
+      "likes_28d": 10,
+      "comments": 0,
+      "watch_hours_28d": 2.4307,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 4009,
+      "ctr_pct_28d": 2
+    },
+    {
+      "video_id": "IsOMKiSPl2w",
+      "title": "NMIXX Birthday Wish on Music Bank: Did You Catch This? #Shorts",
+      "url": "https://www.youtube.com/shorts/IsOMKiSPl2w",
+      "published_date_kst": "2026-11-01",
+      "published_date_in_export": "Oct 31, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1255,
+      "views_lifetime": 1255,
+      "likes_28d": 23,
+      "comments": 0,
+      "watch_hours_28d": 1.6689,
+      "subscribers_gained_28d": 1,
+      "thumbnail_impressions_28d": 1649,
+      "ctr_pct_28d": 1.94
+    },
+    {
+      "video_id": "CF6iiuWx4s4",
+      "title": "The Detail Everyone Missed in NCT WISH's I SPY Stage #Shorts",
+      "url": "https://www.youtube.com/shorts/CF6iiuWx4s4",
+      "published_date_kst": "2026-11-01",
+      "published_date_in_export": "Nov 1, 2026",
+      "visibility": "공개",
+      "duration_sec": 48,
+      "views_28d": 1333,
+      "views_lifetime": 1333,
+      "likes_28d": 16,
+      "comments": 0,
+      "watch_hours_28d": 2.2599,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 2489,
+      "ctr_pct_28d": 4.26
+    }
+  ],
+  "notes": {
+    "views_28d_vs_views_lifetime": "views_28d = 지난 28일(2026-10-30~11-26) 조회수(고급 모드 내보내기), views_lifetime = 콘텐츠 목록의 누적 조회수(수집 시점).",
+    "likes_28d": "지난 28일 동안 발생한 좋아요 수(내보내기). 누적 좋아요와 다를 수 있음(예: TWICE 61 vs 대시보드 누적 75).",
+    "comments": "콘텐츠 목록의 댓글 수(누적, 수집 시점).",
+    "not_included": "롱폼 동영상·재생목록 분석, 수익 창출 데이터, 시청 지속 그래프(개별 영상의 구간별 유지율)는 수집 범위에서 제외."
+  }
+}
