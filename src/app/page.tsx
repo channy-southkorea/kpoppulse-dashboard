@@ -97,7 +97,7 @@ export default function Page() {
           <SectionHeading
             index="05"
             title="전체 Shorts 성과"
-            desc="49편 전부 — 검색·정렬·필터로 상위 성과와 저조/이상치를 구분해 봅니다"
+            desc={`${data.videos.length}편 전부 — 검색·정렬·필터로 상위 성과와 저조/이상치를 구분해 봅니다`}
           />
           <ShortsTable />
         </section>
