@@ -1,5 +1,5 @@
 import { Card, Pill } from "@/components/ui";
-import { daily, dailyStats, data, fmtDate, fmtInt } from "@/lib/analytics";
+import { daily, dailyStats, data, fmtDate, fmtInt, periodRange } from "@/lib/analytics";
 
 const max = dailyStats.max;
 const change = dailyStats.prev7 > 0 ? ((dailyStats.last7 - dailyStats.prev7) / dailyStats.prev7) * 100 : 0;
@@ -114,7 +114,7 @@ export default function DailyViews() {
         <span className="inline-flex items-center gap-1.5">
           <span className="h-2 w-2 rounded-sm bg-white/25" /> 그 외
         </span>
-        <span className="ml-auto text-white/25">데이터: Studio 일별 조회수 (2026-10-30 ~ 2026-11-26)</span>
+        <span className="ml-auto text-white/25">데이터: Studio 일별 조회수 ({periodRange.start} ~ {periodRange.end})</span>
       </div>
     </Card>
   );

@@ -262,6 +262,11 @@ export const goalProgress = {
 
 /** 일별 조회수 — 최고/최저/최근 7일 합계 */
 export const daily = data.overview.daily_views;
+/** 내보내기 기준 28일 창 (일별 데이터의 첫날 ~ 마지막 날) */
+export const periodRange = {
+  start: daily[0].date,
+  end: daily[daily.length - 1].date,
+};
 export const dailyStats = {
   best: daily.reduce((a, b) => (b.views > a.views ? b : a), daily[0]),
   worst: daily.reduce((a, b) => (b.views < a.views ? b : a), daily[0]),

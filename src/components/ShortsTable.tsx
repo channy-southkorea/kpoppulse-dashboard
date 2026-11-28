@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { Pill } from "@/components/ui";
-import { flagged, fmtDateFull, fmtInt, fmtPct, rowFlags, totals, type Video } from "@/lib/analytics";
+import { flagged, fmtDateFull, fmtInt, fmtPct, periodRange, rowFlags, totals, type Video } from "@/lib/analytics";
 import { data } from "@/lib/analytics";
 
 type SortKey =
@@ -290,7 +290,7 @@ export default function ShortsTable() {
       </div>
 
       <div className="border-t border-white/[0.06] px-5 py-3 text-[10.5px] leading-relaxed text-white/30 sm:px-6">
-        조회수·좋아요·CTR·시청 시간은 지난 28일(2026-10-30 ~ 2026-11-26) 내보내기 값, 누적 조회·댓글은 수집 시점 콘텐츠 목록
+        조회수·좋아요·CTR·시청 시간은 지난 28일({periodRange.start} ~ {periodRange.end}) 내보내기 값, 누적 조회·댓글은 수집 시점 콘텐츠 목록
         값입니다. 상위 성과는 28일 조회수 상위 5편, CTR 저조는 노출 1,000회 이상·CTR 0.5% 미만 기준입니다.
       </div>
     </div>

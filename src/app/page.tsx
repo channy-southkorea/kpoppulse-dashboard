@@ -7,14 +7,14 @@ import KpiCards from "@/components/KpiCards";
 import ShortsTable from "@/components/ShortsTable";
 import TrafficSources from "@/components/TrafficSources";
 import { SectionHeading } from "@/components/ui";
-import { data, fmtInt, ov } from "@/lib/analytics";
+import { data, fmtInt, ov, periodRange } from "@/lib/analytics";
 
 const nav = [
   { href: "#kpi", label: "핵심 지표" },
   { href: "#trend", label: "조회 추이" },
   { href: "#engagement", label: "참여·길이" },
   { href: "#audience", label: "시청자층" },
-  { href: "#shorts", label: "Shorts 49" },
+  { href: "#shorts", label: `Shorts ${data.videos.length}` },
   { href: "#actions", label: "개선 포인트" },
 ];
 
@@ -46,7 +46,7 @@ export default function Page() {
           <SectionHeading
             index="01"
             title="핵심 지표"
-            desc="지난 28일(2026-10-30 ~ 2026-11-26) 채널 전체 성과 — 조회수·시청 시간·구독자·참여·노출"
+            desc={`지난 28일(${periodRange.start} ~ ${periodRange.end}) 채널 전체 성과 — 조회수·시청 시간·구독자·참여·노출`}
             right={
               <div className="flex items-center gap-2 text-[11px] text-white/35">
                 <span className="num font-semibold text-white/70">{fmtInt(ov.views)}회</span> 조회

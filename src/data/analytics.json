@@ -1,18 +1,18 @@
 {
   "meta": {
     "source": "YouTube Studio (studio.youtube.com) — 채널 통계 / 콘텐츠 / 대시보드",
-    "collected_at_kst": "2026-11-28T07:18:00+09:00",
+    "collected_at_kst": "2026-11-29T07:10:00+09:00",
     "collected_by": "Pickle (자동 수집, 채널 소유 계정 로그인 세션)",
     "signed_in_account": "채널 소유 계정 (로그인 세션)",
-    "reporting_period_ui": "2026-10-30 ~ 2026-11-26 (지난 28일)",
-    "reporting_period_export_filename": "2026-10-30_2026-11-27",
+    "reporting_period_ui": "2026-10-31 ~ 2026-11-27 (지난 28일)",
+    "reporting_period_export_filename": "2026-10-31_2026-11-28",
     "timezone_note": "Studio UI는 KST 기준, 일부 CSV의 게시일은 미국 시간대 기준으로 하루 차이가 날 수 있음. 게시일은 콘텐츠 목록 기준(KST)을 사용.",
     "note_metric_change": "Studio 공지: 조회수·시청 시간에 TV 공동 시청이 포함되어 최근 수치가 이전보다 높을 수 있음.",
-    "rounding": "5.0만·1.7만·2.5천 같은 값은 Studio 화면 반올림 표기. CSV로 받은 수치는 원값.",
+    "rounding": "5.3만·1.8만·2.5천 같은 값은 Studio 화면 반올림 표기. CSV로 받은 수치는 원값.",
     "handle_note": "핸들 @KPopPulse_Daily는 작업 지시서 기준 표기. Studio 화면에는 채널명(KPopPulse)과 채널 ID(UC66nGafb-WatQ6am-JhYnSQ)만 확인됨.",
-    "sum_check": "Studio 합계 28일 조회수 50,138 = 일별(날짜) 내보내기 합계 50,138. 영상별 조회수 합계는 50,154로 합계보다 16 많음(Studio의 영상별 귀속 반올림 차이). likes_28d 합계 917 = Studio 합계 917. 직전 01:45 수집값 50,155는 Studio가 이후 재집계한 값으로 28일 창(10-30~11-26)은 동일.",
-    "raw_exports": "downloads/kpoppulse-studio-exports/ (Studio \"현재 화면 내보내기\" 원본 zip + run-2026-11-28-0708/ 압축 해제 csv)",
-    "build_script": "downloads/kpoppulse-studio-exports/csv/build_json_2026-11-28.py"
+    "sum_check": "Studio 합계 28일 조회수 53,858 = 일별(날짜) 내보내기 합계 53,858. 영상별 조회수 합계는 53,879로 합계보다 21 많음(Studio의 영상별 귀속 반올림). likes_28d 합계 972 = Studio 합계 972. 28일 창이 전일(10-30~11-26)보다 하루 밀려 10-31~11-27이며, 10-30(조회수 1)이 빠지고 11-27(3,742)이 들어옴. 같은 날짜 재집계분은 -21(11-24 2,025→2,004).",
+    "raw_exports": "downloads/kpoppulse-studio-exports/ (Studio \"현재 화면 내보내기\" 원본 zip + run-2026-11-29-0700/ 압축 해제 csv)",
+    "build_script": "downloads/kpoppulse-studio-exports/csv/build_json_2026-11-29.py"
   },
   "channel": {
     "name": "KPopPulse",
@@ -20,10 +20,10 @@
     "handle": "@KPopPulse_Daily",
     "subscribers_total": 20,
     "subscribers_change_28d": 19,
-    "monthly_viewers": 16000,
-    "monthly_viewers_display": "1.6만",
+    "monthly_viewers": 18000,
+    "monthly_viewers_display": "1.8만",
     "content_type": "Shorts 전용 (롱폼 없음)",
-    "shorts_total": 49,
+    "shorts_total": 51,
     "status": "로그인 유지 상태였고 현재 선택된 브랜드 채널도 KPopPulse — 채널 전환 없이 수집.",
     "achievements": [
       {
@@ -39,34 +39,30 @@
         "blocked_since_kst": "2026-11-19 08:45",
         "studio_wording": "하나 이상의 소유권 주장으로 인해 동영상이 차단되었습니다. 이는 저작권 위반 경고가 아니며 채널에 영향을 주지 않습니다.",
         "channel_strikes": 0,
-        "note": "이 동영상은 현재 Shorts 목록(49개)에 나타나지 않음 → 삭제되었거나 목록에서 빠진 상태로 추정(확인된 사실 아님)."
+        "note": "이 동영상은 현재 Shorts 목록(51개)에 나타나지 않음 → 삭제되었거나 목록에서 빠진 상태로 추정(확인된 사실 아님)."
       }
     ]
   },
   "overview": {
     "28d": {
-      "views": 50138,
-      "watch_hours": 99.5873,
+      "views": 53858,
+      "watch_hours": 108.7716,
       "subscribers_net_change": 19,
       "avg_view_duration": "0:00:17",
-      "thumbnail_impressions": 81854,
+      "thumbnail_impressions": 83941,
       "ctr_pct": 1.8,
-      "likes": 917,
-      "engaged_views_display": "1.7만 (약 17,000, 카드 반올림)",
+      "likes": 972,
+      "engaged_views_display": "1.9만 (약 19,000, 카드 반올림)",
       "shorts_subscribers_change": 23
     },
     "90d": {
-      "views_display": "5.0만",
-      "watch_hours": 99.5873,
+      "views_display": "5.3만",
+      "watch_hours": 108.7716,
       "subscribers_net_change": 19,
-      "note": "채널 데이터가 2026-10-30부터 시작해 90일과 28일 수치가 동일함(채널 개설 직후)."
+      "note": "채널 데이터가 2026-10-30부터 시작해 90일과 28일 수치가 사실상 동일함(채널 개설 직후)."
     },
-    "last_48h_views_at_collection": 6890,
+    "last_48h_views_at_collection": 6649,
     "daily_views": [
-      {
-        "date": "2026-10-30",
-        "views": 1
-      },
       {
         "date": "2026-10-31",
         "views": 4567
@@ -165,7 +161,7 @@
       },
       {
         "date": "2026-11-24",
-        "views": 2025
+        "views": 2004
       },
       {
         "date": "2026-11-25",
@@ -174,25 +170,29 @@
       {
         "date": "2026-11-26",
         "views": 4551
+      },
+      {
+        "date": "2026-11-27",
+        "views": 3742
       }
     ],
-    "daily_views_sum": 50138
+    "daily_views_sum": 53858
   },
   "shorts_analytics": {
     "viewer_engagement_28d": {
       "swiped_away_kept_watching": {
-        "계속 시청함_pct": 35.0,
-        "이탈함_pct": 65.0
+        "계속 시청함_pct": 35.7,
+        "이탈함_pct": 64.3
       }
     },
     "how_viewers_find_shorts_28d": [
       {
         "source": "Shorts 피드",
-        "pct": 86.9
+        "pct": 87.3
       },
       {
         "source": "YouTube 검색",
-        "pct": 12.0
+        "pct": 11.6
       },
       {
         "source": "기타 YouTube 기능",
@@ -200,7 +200,7 @@
       },
       {
         "source": "탐색 기능",
-        "pct": 0.3
+        "pct": 0.2
       },
       {
         "source": "채널 페이지",
@@ -214,43 +214,43 @@
     "traffic_sources_28d": [
       {
         "source": "Shorts 피드",
-        "views": 43565,
-        "watch_hours": 84.5829,
+        "views": 47013,
+        "watch_hours": 93.2606,
         "avg_view_duration": "0:00:17",
         "thumbnail_impressions": null,
         "ctr_pct": null
       },
       {
         "source": "YouTube 검색",
-        "views": 6015,
-        "watch_hours": 13.3554,
+        "views": 6261,
+        "watch_hours": 13.7513,
         "avg_view_duration": "0:00:17",
-        "thumbnail_impressions": 80686,
+        "thumbnail_impressions": 82611,
         "ctr_pct": 1.75
       },
       {
         "source": "기타 YouTube 기능",
-        "views": 351,
-        "watch_hours": 1.0071,
+        "views": 386,
+        "watch_hours": 1.1063,
         "avg_view_duration": "0:00:15",
         "thumbnail_impressions": null,
         "ctr_pct": null
       },
       {
         "source": "탐색 기능",
-        "views": 128,
-        "watch_hours": 0.39,
-        "avg_view_duration": "0:00:23",
-        "thumbnail_impressions": 788,
-        "ctr_pct": 6.6
+        "views": 132,
+        "watch_hours": 0.4036,
+        "avg_view_duration": "0:00:22",
+        "thumbnail_impressions": 818,
+        "ctr_pct": 6.72
       },
       {
         "source": "채널 페이지",
-        "views": 47,
-        "watch_hours": 0.1163,
-        "avg_view_duration": "0:00:17",
-        "thumbnail_impressions": 332,
-        "ctr_pct": 1.51
+        "views": 50,
+        "watch_hours": 0.1229,
+        "avg_view_duration": "0:00:16",
+        "thumbnail_impressions": 461,
+        "ctr_pct": 1.52
       },
       {
         "source": "외부",
@@ -273,22 +273,22 @@
         "views": 6,
         "watch_hours": 0.0302,
         "avg_view_duration": "0:00:26",
-        "thumbnail_impressions": 46,
-        "ctr_pct": 2.17
+        "thumbnail_impressions": 49,
+        "ctr_pct": 2.04
+      },
+      {
+        "source": "직접 입력 또는 알 수 없음",
+        "views": 3,
+        "watch_hours": 0.0072,
+        "avg_view_duration": "0:00:11",
+        "thumbnail_impressions": null,
+        "ctr_pct": null
       },
       {
         "source": "사운드 페이지",
         "views": 3,
         "watch_hours": 0.0009,
         "avg_view_duration": null,
-        "thumbnail_impressions": null,
-        "ctr_pct": null
-      },
-      {
-        "source": "직접 입력 또는 알 수 없음",
-        "views": 2,
-        "watch_hours": 0.0039,
-        "avg_view_duration": "0:00:10",
         "thumbnail_impressions": null,
         "ctr_pct": null
       },
@@ -319,113 +319,113 @@
     "new_vs_returning_views_28d": [
       {
         "segment": "신규 시청자",
-        "thumbnail_impressions": 81020,
+        "thumbnail_impressions": 83080,
         "ctr_pct": 1.77,
-        "views": 48437,
-        "watch_hours": 96.3471,
+        "views": 51909,
+        "watch_hours": 104.855,
         "avg_view_duration": "0:00:17"
       },
       {
         "segment": "재방문 시청자",
-        "thumbnail_impressions": 834,
-        "ctr_pct": 4.44,
-        "views": 1701,
-        "watch_hours": 3.2402,
+        "thumbnail_impressions": 861,
+        "ctr_pct": 4.65,
+        "views": 1966,
+        "watch_hours": 3.9286,
         "avg_view_duration": "0:00:14"
       }
     ],
-    "new_vs_returning_note": "지난 28일 내보내기: 신규 48,437 + 재방문 1,701 = 50,138 (합계와 일치).",
+    "new_vs_returning_note": "지난 28일 내보내기: 신규 51,909 + 재방문 1,966 = 53,875 (Studio 합계 53,858과 17 차이, 귀속 반올림).",
     "top_country_share_pct": {
-      "대한민국": 35.6,
-      "미국": 9.4,
-      "인도네시아": 8.3,
-      "일본": 6.8,
-      "필리핀": 5.4
+      "대한민국": 35.2,
+      "미국": 9.5,
+      "인도네시아": 8.2,
+      "일본": 6.7,
+      "필리핀": 5.5
     },
     "countries_28d": [
       {
         "country": "KR",
-        "views": 17874,
-        "watch_hours": 21.8759,
+        "views": 18984,
+        "watch_hours": 23.0214,
         "avg_view_duration": "0:00:15"
       },
       {
         "country": "US",
-        "views": 4699,
-        "watch_hours": 12.8905,
-        "avg_view_duration": "0:00:17"
+        "views": 5105,
+        "watch_hours": 14.0467,
+        "avg_view_duration": "0:00:16"
       },
       {
         "country": "ID",
-        "views": 4157,
-        "watch_hours": 7.4134,
+        "views": 4435,
+        "watch_hours": 7.9959,
         "avg_view_duration": "0:00:16"
       },
       {
         "country": "JP",
-        "views": 3422,
-        "watch_hours": 7.7361,
-        "avg_view_duration": "0:00:23"
-      },
-      {
-        "country": "PH",
-        "views": 2706,
-        "watch_hours": 7.2705,
+        "views": 3629,
+        "watch_hours": 8.0301,
         "avg_view_duration": "0:00:22"
       },
       {
+        "country": "PH",
+        "views": 2960,
+        "watch_hours": 8.0191,
+        "avg_view_duration": "0:00:21"
+      },
+      {
         "country": "IN",
-        "views": 2609,
-        "watch_hours": 6.1847,
+        "views": 2831,
+        "watch_hours": 6.8203,
         "avg_view_duration": "0:00:14"
       },
       {
         "country": "MY",
-        "views": 884,
-        "watch_hours": 2.259,
+        "views": 984,
+        "watch_hours": 2.555,
         "avg_view_duration": "0:00:17"
       },
       {
         "country": "CA",
-        "views": 740,
-        "watch_hours": 2.1584,
+        "views": 811,
+        "watch_hours": 2.3823,
         "avg_view_duration": "0:00:17"
       },
       {
         "country": "GB",
-        "views": 608,
-        "watch_hours": 1.8399,
+        "views": 690,
+        "watch_hours": 2.0792,
         "avg_view_duration": "0:00:17"
       },
       {
         "country": "DE",
-        "views": 494,
-        "watch_hours": 1.3545,
+        "views": 553,
+        "watch_hours": 1.5559,
         "avg_view_duration": "0:00:16"
       },
       {
         "country": "MX",
-        "views": 427,
-        "watch_hours": 0.5718,
+        "views": 460,
+        "watch_hours": 0.6236,
         "avg_view_duration": "0:00:14"
       },
       {
         "country": "AU",
-        "views": 348,
-        "watch_hours": 0.9837,
+        "views": 404,
+        "watch_hours": 1.1649,
         "avg_view_duration": "0:00:15"
       },
       {
         "country": "SG",
-        "views": 285,
-        "watch_hours": 0.8963,
+        "views": 332,
+        "watch_hours": 1.0571,
         "avg_view_duration": "0:00:17"
       },
       {
         "country": "VN",
-        "views": 213,
-        "watch_hours": 0.3211,
-        "avg_view_duration": "0:00:13"
+        "views": 260,
+        "watch_hours": 0.4539,
+        "avg_view_duration": "0:00:14"
       },
       {
         "country": "BR",
@@ -435,27 +435,45 @@
       },
       {
         "country": "TH",
-        "views": 126,
-        "watch_hours": 0.341,
-        "avg_view_duration": "0:00:16"
+        "views": 167,
+        "watch_hours": 1.6569,
+        "avg_view_duration": "0:01:03"
       },
       {
         "country": "NL",
-        "views": 123,
-        "watch_hours": 0.3671,
+        "views": 141,
+        "watch_hours": 0.414,
         "avg_view_duration": "0:00:16"
       },
       {
         "country": "FR",
-        "views": 117,
-        "watch_hours": 0.3064,
-        "avg_view_duration": "0:00:16"
+        "views": 140,
+        "watch_hours": 0.3639,
+        "avg_view_duration": "0:00:15"
       },
       {
         "country": "ZA",
-        "views": 110,
-        "watch_hours": 0.3168,
+        "views": 127,
+        "watch_hours": 0.3639,
         "avg_view_duration": "0:00:16"
+      },
+      {
+        "country": "SE",
+        "views": 95,
+        "watch_hours": 0.3426,
+        "avg_view_duration": "0:00:17"
+      },
+      {
+        "country": "HK",
+        "views": 90,
+        "watch_hours": 0.3197,
+        "avg_view_duration": "0:00:20"
+      },
+      {
+        "country": "PK",
+        "views": 84,
+        "watch_hours": 0.2458,
+        "avg_view_duration": "0:00:13"
       },
       {
         "country": "UZ",
@@ -470,22 +488,16 @@
         "avg_view_duration": "0:00:13"
       },
       {
-        "country": "PK",
-        "views": 70,
-        "watch_hours": 0.1966,
-        "avg_view_duration": "0:00:13"
+        "country": "TW",
+        "views": 72,
+        "watch_hours": 0.1815,
+        "avg_view_duration": "0:00:15"
       },
       {
-        "country": "SE",
-        "views": 69,
-        "watch_hours": 0.2592,
-        "avg_view_duration": "0:00:18"
-      },
-      {
-        "country": "HK",
-        "views": 65,
-        "watch_hours": 0.2517,
-        "avg_view_duration": "0:00:24"
+        "country": "PL",
+        "views": 57,
+        "watch_hours": 0.1478,
+        "avg_view_duration": "0:00:14"
       },
       {
         "country": "BD",
@@ -500,22 +512,16 @@
         "avg_view_duration": "0:00:17"
       },
       {
+        "country": "IT",
+        "views": 46,
+        "watch_hours": 0.1101,
+        "avg_view_duration": "0:00:15"
+      },
+      {
         "country": "ES",
         "views": 45,
         "watch_hours": 0.1145,
         "avg_view_duration": "0:00:16"
-      },
-      {
-        "country": "TW",
-        "views": 44,
-        "watch_hours": 0.1272,
-        "avg_view_duration": "0:00:17"
-      },
-      {
-        "country": "PL",
-        "views": 41,
-        "watch_hours": 0.0981,
-        "avg_view_duration": "0:00:15"
       },
       {
         "country": "KE",
@@ -542,12 +548,6 @@
         "avg_view_duration": "0:00:17"
       },
       {
-        "country": "IT",
-        "views": 25,
-        "watch_hours": 0.0652,
-        "avg_view_duration": "0:00:16"
-      },
-      {
         "country": "TR",
         "views": 23,
         "watch_hours": 0.0705,
@@ -566,9 +566,21 @@
         "avg_view_duration": "0:00:14"
       },
       {
+        "country": "SA",
+        "views": 18,
+        "watch_hours": 0.0422,
+        "avg_view_duration": "0:00:12"
+      },
+      {
         "country": "CH",
         "views": 14,
         "watch_hours": 0.045,
+        "avg_view_duration": "0:00:15"
+      },
+      {
+        "country": "NP",
+        "views": 14,
+        "watch_hours": 0.0516,
         "avg_view_duration": "0:00:15"
       },
       {
@@ -576,6 +588,12 @@
         "views": 13,
         "watch_hours": 0.0381,
         "avg_view_duration": "0:00:13"
+      },
+      {
+        "country": "IE",
+        "views": 10,
+        "watch_hours": 0.0394,
+        "avg_view_duration": "0:00:14"
       },
       {
         "country": "AR",
@@ -602,12 +620,6 @@
         "avg_view_duration": null
       },
       {
-        "country": "SA",
-        "views": 0,
-        "watch_hours": 0,
-        "avg_view_duration": null
-      },
-      {
         "country": "VE",
         "views": 0,
         "watch_hours": 0,
@@ -617,113 +629,113 @@
     "age_28d": [
       {
         "age_group": "만 13–17세",
-        "views_share_pct": 7.75,
+        "views_share_pct": 8.2,
         "avg_view_duration": "0:00:15",
-        "avg_view_percentage": 45.47,
-        "watch_hours_share_pct": 8.33
+        "avg_view_percentage": 48.01,
+        "watch_hours_share_pct": 8.85
       },
       {
         "age_group": "만 18–24세",
-        "views_share_pct": 14.59,
+        "views_share_pct": 15,
         "avg_view_duration": "0:00:14",
-        "avg_view_percentage": 40.14,
-        "watch_hours_share_pct": 13.01
+        "avg_view_percentage": 42.64,
+        "watch_hours_share_pct": 13.52
       },
       {
         "age_group": "만 25–34세",
-        "views_share_pct": 36.17,
-        "avg_view_duration": "0:00:16",
-        "avg_view_percentage": 41.72,
-        "watch_hours_share_pct": 32.3
+        "views_share_pct": 35.93,
+        "avg_view_duration": "0:00:17",
+        "avg_view_percentage": 45.81,
+        "watch_hours_share_pct": 33.43
       },
       {
         "age_group": "만 35–44세",
-        "views_share_pct": 21.45,
+        "views_share_pct": 21.19,
         "avg_view_duration": "0:00:19",
-        "avg_view_percentage": 50.71,
-        "watch_hours_share_pct": 23.77
+        "avg_view_percentage": 51.43,
+        "watch_hours_share_pct": 22.69
       },
       {
         "age_group": "만 45–54세",
-        "views_share_pct": 14.85,
+        "views_share_pct": 14.61,
         "avg_view_duration": "0:00:15",
-        "avg_view_percentage": 40.53,
-        "watch_hours_share_pct": 14.66
+        "avg_view_percentage": 41.58,
+        "watch_hours_share_pct": 14.09
       },
       {
         "age_group": "만 55–64세",
-        "views_share_pct": 4.26,
+        "views_share_pct": 4.09,
         "avg_view_duration": "0:00:22",
-        "avg_view_percentage": 60.26,
-        "watch_hours_share_pct": 6.51
+        "avg_view_percentage": 60.2,
+        "watch_hours_share_pct": 6.01
       },
       {
         "age_group": "만 65세 이상",
-        "views_share_pct": 0.94,
+        "views_share_pct": 0.98,
         "avg_view_duration": "0:00:20",
         "avg_view_percentage": 61.52,
-        "watch_hours_share_pct": 1.42
+        "watch_hours_share_pct": 1.41
       }
     ],
     "gender_28d": [
       {
         "gender": "여성",
-        "views_share_pct": 64.73,
-        "avg_view_duration": "0:00:17",
-        "avg_view_percentage": 45.93,
-        "watch_hours_share_pct": 66.61
+        "views_share_pct": 64.42,
+        "avg_view_duration": "0:00:16",
+        "avg_view_percentage": 46.95,
+        "watch_hours_share_pct": 65.47
       },
       {
         "gender": "남성",
-        "views_share_pct": 35.23,
+        "views_share_pct": 35.55,
         "avg_view_duration": "0:00:18",
-        "avg_view_percentage": 45.87,
-        "watch_hours_share_pct": 33.32
+        "avg_view_percentage": 49.51,
+        "watch_hours_share_pct": 34.47
       },
       {
         "gender": "사용자가 지정",
-        "views_share_pct": 0.04,
+        "views_share_pct": 0.03,
         "avg_view_duration": "0:00:17",
         "avg_view_percentage": 74.6,
         "watch_hours_share_pct": 0.06
       }
     ],
-    "age_note": "아래 표는 고급 모드 내보내기(조회수 %) 정밀값: 13-17 7.75, 18-24 14.59, 25-34 36.17, 35-44 21.45, 45-54 14.85, 55-64 4.26, 65+ 0.94. 시청자층 탭 카드(반올림)는 8.2 / 15.2 / 35.2 / 21.6 / 14.4 / 4.4 / 1.0%로 25-34 등 일부 구간이 내보내기와 다르게 표시됨(Studio 화면 간 집계 차이).",
-    "gender_note": "시청자층 탭 카드: 여성 64.3% / 남성 35.7% (반올림) — 아래 표는 내보내기 정밀값.",
+    "age_note": "아래 표는 고급 모드 내보내기(조회수 %) 정밀값: 13-17 8.20, 18-24 15.00, 25-34 35.93, 35-44 21.19, 45-54 14.61, 55-64 4.09, 65+ 0.98. 시청자층 탭 카드(반올림)는 8.6 / 15.6 / 35.0 / 21.4 / 14.2 / 4.2 / 1.1%로 13-17·18-24 등 일부 구간이 내보내기와 다르게 표시됨(Studio 화면 간 집계 차이).",
+    "gender_note": "시청자층 탭 카드: 여성 63.9% / 남성 36.1% (반올림) — 아래 표는 내보내기 정밀값(여성 64.42 / 남성 35.55 / 사용자 지정 0.03).",
     "device_views_28d": [
       {
         "device": "휴대전화",
-        "views": 41464,
-        "pct": 82.7
+        "views": 44406,
+        "pct": 82.5
       },
       {
         "device": "태블릿",
-        "views": 4076,
-        "pct": 8.1
+        "views": 4490,
+        "pct": 8.3
       },
       {
         "device": "컴퓨터",
-        "views": 2972,
+        "views": 3204,
         "pct": 5.9
       },
       {
         "device": "TV",
-        "views": 1587,
+        "views": 1732,
         "pct": 3.2
       }
     ],
     "device_watch_time_pct": {
-      "휴대전화": 76.7,
-      "태블릿": 10.6,
-      "컴퓨터": 6.7,
+      "휴대전화": 75.7,
+      "태블릿": 10.5,
+      "컴퓨터": 7.8,
       "TV": 5.9,
-      "공동 시청률": 1.5
+      "공동 시청률": 1.49
     },
-    "unique_reach_28d": 43650,
+    "unique_reach_28d": 46635,
     "youtube_product_views_28d": [
       {
         "product": "YouTube",
-        "views": 50136
+        "views": 53873
       },
       {
         "product": "YouTube Music",
@@ -732,11 +744,11 @@
     ],
     "subscription_status_watch_time_pct": {
       "구독 중": 0.0,
-      "구독 안 함": 100.0
+      "구독 안함": 100.0
     },
     "caption_language_28d": {
-      "자막 없음": 89.8,
-      "영어": 10.1
+      "자막 없음": 89.1,
+      "영어": 10.8
     },
     "when_viewers_are_on_youtube": null,
     "when_viewers_are_on_youtube_status": "데이터 불충분 (Studio 표시)",
@@ -746,97 +758,132 @@
     "channels_audience_watches_status": "데이터 불충분 (Studio 표시)",
     "audience_driving_videos_90d": [
       {
-        "title": "HYORIN's 'My Santa' is a Christmas carol you won't see coming",
+        "title": "HYORIN's 'My Santa' is a Christmas carol you won't see coming #Shorts",
         "level": "보통"
       },
       {
-        "title": "Stray Kids' Chk Chk Boom keeps going viral with fan cams from overseas",
+        "title": "Stray Kids' Chk Chk Boom keeps going viral with fan cams from overseas #Shorts",
         "level": "낮음"
       },
       {
-        "title": "BTS's 'Dynamite' is still blowing up. Why fans say it's iconic",
+        "title": "BTS's 'Dynamite' is still blowing up. Why fans say it's iconic #Shorts",
         "level": "낮음"
       },
       {
-        "title": "RIIZE X PLAVE 'Lowkey' Collab Drops 11/30, Fans Can't Stop Guessing",
+        "title": "RIIZE X PLAVE 'Lowkey' Collab Drops 11/30, Fans Can't Stop Guessing #Shorts",
         "level": "낮음"
       },
       {
-        "title": "ZEROBASEONE EMP's 'Run' with Dynamic Duo drops Nov 10",
+        "title": "ENHYPEN's XO hit Billboard and North America went unhinged, here's why #Shorts",
         "level": "낮음"
       }
     ]
   },
   "dashboard": {
     "latest_short": {
-      "title": "BABYMONSTER's 'DRIP' goes viral overseas as the world tour nears #Shorts",
-      "video_id": "VS-PwlOOpYI",
-      "views": 598,
+      "title": "Why ATEEZ's WORK crowd in North America stands out #Shorts",
+      "video_id": "zmWUDnx0gl4",
+      "views": 273,
       "comments": 0,
-      "likes": 8,
-      "elapsed": "처음 7시간 10분",
-      "views_vs_typical": "일반 범위 90~1.1천, 조회수 순위 6/10, 평균 조회율 53.7%"
+      "likes": 3,
+      "elapsed": "처음 8시간 11분",
+      "views_vs_typical": "일반 범위 190~1.1천, 조회수 순위 9/10, 평균 조회율 59.4%"
     },
     "recent_shorts_performance": [
       {
-        "title": "RIIZE's 'Impossible' challenge went unhinged, now Japanese idols join in 🔥 #Shorts",
-        "views": 876,
+        "title": "Wait for the live mic in IVE's REBEL HEART tour fancam #Shorts",
+        "views": 1103,
         "comments": 0,
-        "likes": 12
+        "likes": 4
+      },
+      {
+        "title": "BABYMONSTER's 'DRIP' goes viral overseas as the world tour nears #Shorts",
+        "views": 978,
+        "comments": 0,
+        "likes": 20
+      },
+      {
+        "title": "RIIZE's 'Impossible' challenge went unhinged, now Japanese idols join in 🔥 #Shorts",
+        "views": 1056,
+        "comments": 0,
+        "likes": 13
       },
       {
         "title": "BLACKPINK's 'JUMP' hits Billboard Hot 100 and the world tour fans are going wild #Shorts",
-        "views": 936,
+        "views": 1133,
         "comments": 0,
-        "likes": 16
-      },
-      {
-        "title": "TWICE's Strategy and the North America stadium tour, explained 🔥 #Shorts",
-        "views": 3528,
-        "comments": 0,
-        "likes": 78
-      },
-      {
-        "title": "aespa's 'Whiplash' challenge is going viral worldwide, and the world tour is next #Shorts",
-        "views": 353,
-        "comments": 0,
-        "likes": 3
+        "likes": 21
       }
     ],
     "realtime_top": [
       {
         "title": "TWICE's Strategy and the North America stadium tour, explained 🔥 #Shorts",
-        "views_last_48h": 3600
+        "views_last_48h": 2500
       },
       {
-        "title": "BLACKPINK's 'JUMP' hits Billboard Hot 100 and the world tour fans are going wild #Shorts",
-        "views_last_48h": 940
+        "title": "Wait for the live mic in IVE's REBEL HEART tour fancam #Shorts",
+        "views_last_48h": 1100
       },
       {
         "title": "RIIZE's 'Impossible' challenge went unhinged, now Japanese idols join in 🔥 #Shorts",
-        "views_last_48h": 886
+        "views_last_48h": 1000
       }
     ],
     "recent_subscribers": 3
   },
   "videos": [
     {
-      "video_id": "VS-PwlOOpYI",
-      "title": "BABYMONSTER's 'DRIP' goes viral overseas as the world tour nears #Shorts",
-      "url": "https://www.youtube.com/shorts/VS-PwlOOpYI",
+      "video_id": "zmWUDnx0gl4",
+      "title": "Why ATEEZ's WORK crowd in North America stands out #Shorts",
+      "url": "https://www.youtube.com/shorts/zmWUDnx0gl4",
       "published_date_kst": "2026-11-28",
       "published_date_in_export": null,
       "visibility": "공개",
-      "duration_sec": null,
+      "duration_sec": 19,
       "views_28d": null,
-      "views_lifetime": 529,
+      "views_lifetime": 273,
       "likes_28d": null,
       "comments": 0,
       "watch_hours_28d": null,
       "subscribers_gained_28d": null,
       "thumbnail_impressions_28d": null,
       "ctr_pct_28d": null,
-      "note": "조회수는 2026-11-28 07:0x 수집 시점 콘텐츠 목록 기준(대시보드 카드 598)."
+      "note": "2026-11-28 게시. 28일(10-31~11-27) 내보내기 표에는 아직 집계되지 않아 영상별 28일 값 없음. 누적 조회수 273은 2026-11-29 07:1x 콘텐츠 목록 기준(게시 후 8시간 11분)."
+    },
+    {
+      "video_id": "VS-PwlOOpYI",
+      "title": "BABYMONSTER's 'DRIP' goes viral overseas as the world tour nears #Shorts",
+      "url": "https://www.youtube.com/shorts/VS-PwlOOpYI",
+      "published_date_kst": "2026-11-28",
+      "published_date_in_export": "Nov 27, 2026",
+      "visibility": "공개",
+      "duration_sec": 23,
+      "views_28d": 935,
+      "views_lifetime": 978,
+      "likes_28d": 20,
+      "comments": 0,
+      "watch_hours_28d": 2.701,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 481,
+      "ctr_pct_28d": 1.66
+    },
+    {
+      "video_id": "JdKVERFYPRo",
+      "title": "Wait for the live mic in IVE's REBEL HEART tour fancam #Shorts",
+      "url": "https://www.youtube.com/shorts/JdKVERFYPRo",
+      "published_date_kst": "2026-11-28",
+      "published_date_in_export": "Nov 28, 2026",
+      "visibility": "공개",
+      "duration_sec": 20,
+      "views_28d": 1103,
+      "views_lifetime": 1103,
+      "likes_28d": 4,
+      "comments": 0,
+      "watch_hours_28d": 1.3558,
+      "subscribers_gained_28d": 0,
+      "thumbnail_impressions_28d": 81,
+      "ctr_pct_28d": 2.47,
+      "note": "2026-11-28 게시인데도 28일 내보내기 표에 1,103회로 집계됨(Studio가 최신 업로드에 최근 조회수를 귀속). 누적 조회수도 1,103으로 동일."
     },
     {
       "video_id": "yTPSBqLSPzM",
@@ -846,14 +893,14 @@
       "published_date_in_export": "Nov 26, 2026",
       "visibility": "공개",
       "duration_sec": 22,
-      "views_28d": 830,
-      "views_lifetime": 876,
-      "likes_28d": 13,
+      "views_28d": 889,
+      "views_lifetime": 1056,
+      "likes_28d": 12,
       "comments": 0,
-      "watch_hours_28d": 0.9519,
+      "watch_hours_28d": 1.0414,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 74,
-      "ctr_pct_28d": 1.35
+      "thumbnail_impressions_28d": 246,
+      "ctr_pct_28d": 2.03
     },
     {
       "video_id": "LDjlRL8QwyU",
@@ -862,7 +909,7 @@
       "published_date_kst": "2026-11-27",
       "published_date_in_export": null,
       "visibility": "비공개",
-      "duration_sec": null,
+      "duration_sec": 24,
       "views_28d": null,
       "views_lifetime": 0,
       "likes_28d": null,
@@ -871,7 +918,7 @@
       "subscribers_gained_28d": null,
       "thumbnail_impressions_28d": null,
       "ctr_pct_28d": null,
-      "note": "비공개(업로드만 됨)"
+      "note": "비공개(2026-11-27 업로드만 됨) — 28일 표·누적 조회수 모두 0."
     },
     {
       "video_id": "mq_NMQpCins",
@@ -881,14 +928,14 @@
       "published_date_in_export": "Nov 26, 2026",
       "visibility": "공개",
       "duration_sec": 23,
-      "views_28d": 2581,
-      "views_lifetime": 3528,
-      "likes_28d": 61,
+      "views_28d": 3910,
+      "views_lifetime": 4188,
+      "likes_28d": 89,
       "comments": 0,
-      "watch_hours_28d": 7.6372,
+      "watch_hours_28d": 11.9567,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 30,
-      "ctr_pct_28d": 13.33
+      "thumbnail_impressions_28d": 52,
+      "ctr_pct_28d": 9.62
     },
     {
       "video_id": "eq-gsBWa81Y",
@@ -898,14 +945,14 @@
       "published_date_in_export": "Nov 26, 2026",
       "visibility": "공개",
       "duration_sec": 22,
-      "views_28d": 211,
-      "views_lifetime": 353,
-      "likes_28d": 2,
-      "comments": 0,
-      "watch_hours_28d": 0.216,
+      "views_28d": 429,
+      "views_lifetime": 499,
+      "likes_28d": 3,
+      "comments": 1,
+      "watch_hours_28d": 0.7971,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 325,
-      "ctr_pct_28d": 0.31
+      "thumbnail_impressions_28d": 507,
+      "ctr_pct_28d": 0.59
     },
     {
       "video_id": "JVhQ9lPrALM",
@@ -915,14 +962,14 @@
       "published_date_in_export": "Nov 25, 2026",
       "visibility": "공개",
       "duration_sec": 22,
-      "views_28d": 651,
+      "views_28d": 700,
       "views_lifetime": 694,
       "likes_28d": 4,
       "comments": 0,
-      "watch_hours_28d": 1.9536,
+      "watch_hours_28d": 1.9815,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 675,
-      "ctr_pct_28d": 1.78
+      "thumbnail_impressions_28d": 856,
+      "ctr_pct_28d": 1.75
     },
     {
       "video_id": "6mxi-d056gw",
@@ -932,14 +979,14 @@
       "published_date_in_export": "Nov 26, 2026",
       "visibility": "공개",
       "duration_sec": 22,
-      "views_28d": 934,
-      "views_lifetime": 936,
-      "likes_28d": 16,
+      "views_28d": 944,
+      "views_lifetime": 1133,
+      "likes_28d": 18,
       "comments": 0,
-      "watch_hours_28d": 2.0397,
+      "watch_hours_28d": 2.0636,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 199,
-      "ctr_pct_28d": 1.01
+      "thumbnail_impressions_28d": 321,
+      "ctr_pct_28d": 1.56
     },
     {
       "video_id": "QpmtgGeyAZo",
@@ -949,14 +996,14 @@
       "published_date_in_export": "Nov 25, 2026",
       "visibility": "공개",
       "duration_sec": 23,
-      "views_28d": 1303,
+      "views_28d": 1304,
       "views_lifetime": 1282,
       "likes_28d": 11,
       "comments": 0,
-      "watch_hours_28d": 1.5756,
+      "watch_hours_28d": 1.5758,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 260,
-      "ctr_pct_28d": 2.31
+      "thumbnail_impressions_28d": 285,
+      "ctr_pct_28d": 2.11
     },
     {
       "video_id": "rDYdmsiaYMg",
@@ -966,14 +1013,14 @@
       "published_date_in_export": "Nov 23, 2026",
       "visibility": "공개",
       "duration_sec": 24,
-      "views_28d": 1057,
-      "views_lifetime": 1055,
-      "likes_28d": 17,
+      "views_28d": 1054,
+      "views_lifetime": 1054,
+      "likes_28d": 18,
       "comments": 0,
-      "watch_hours_28d": 1.7088,
+      "watch_hours_28d": 1.7173,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 996,
-      "ctr_pct_28d": 3.92
+      "thumbnail_impressions_28d": 1042,
+      "ctr_pct_28d": 4.03
     },
     {
       "video_id": "-L_ZrLqje2A",
@@ -983,14 +1030,14 @@
       "published_date_in_export": "Nov 23, 2026",
       "visibility": "공개",
       "duration_sec": 24,
-      "views_28d": 1133,
+      "views_28d": 1130,
       "views_lifetime": 1125,
       "likes_28d": 35,
       "comments": 0,
-      "watch_hours_28d": 1.9108,
+      "watch_hours_28d": 1.9106,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 249,
-      "ctr_pct_28d": 5.22
+      "thumbnail_impressions_28d": 261,
+      "ctr_pct_28d": 4.98
     },
     {
       "video_id": "seYCV4_9QK4",
@@ -1000,14 +1047,14 @@
       "published_date_in_export": "Nov 22, 2026",
       "visibility": "공개",
       "duration_sec": 23,
-      "views_28d": 1349,
-      "views_lifetime": 1343,
+      "views_28d": 1343,
+      "views_lifetime": 1345,
       "likes_28d": 67,
       "comments": 0,
-      "watch_hours_28d": 2.391,
+      "watch_hours_28d": 2.3804,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 1329,
-      "ctr_pct_28d": 1.5
+      "thumbnail_impressions_28d": 1361,
+      "ctr_pct_28d": 1.47
     },
     {
       "video_id": "eRpcnp9NuKc",
@@ -1017,14 +1064,14 @@
       "published_date_in_export": "Nov 23, 2026",
       "visibility": "공개",
       "duration_sec": 26,
-      "views_28d": 254,
+      "views_28d": 253,
       "views_lifetime": 253,
       "likes_28d": 0,
       "comments": 0,
-      "watch_hours_28d": 0.2329,
+      "watch_hours_28d": 0.2319,
       "subscribers_gained_28d": 1,
-      "thumbnail_impressions_28d": 88,
-      "ctr_pct_28d": 1.14
+      "thumbnail_impressions_28d": 92,
+      "ctr_pct_28d": 1.09
     },
     {
       "video_id": "ajw4mi0Oyhw",
@@ -1040,8 +1087,8 @@
       "comments": 0,
       "watch_hours_28d": 1.8423,
       "subscribers_gained_28d": 1,
-      "thumbnail_impressions_28d": 620,
-      "ctr_pct_28d": 0.97
+      "thumbnail_impressions_28d": 634,
+      "ctr_pct_28d": 0.95
     },
     {
       "video_id": "p6M5-LXoKBw",
@@ -1051,14 +1098,14 @@
       "published_date_in_export": "Nov 21, 2026",
       "visibility": "공개",
       "duration_sec": 26,
-      "views_28d": 252,
-      "views_lifetime": 259,
+      "views_28d": 260,
+      "views_lifetime": 263,
       "likes_28d": 2,
       "comments": 0,
-      "watch_hours_28d": 0.1948,
+      "watch_hours_28d": 0.198,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 3746,
-      "ctr_pct_28d": 1.04
+      "thumbnail_impressions_28d": 4039,
+      "ctr_pct_28d": 0.97
     },
     {
       "video_id": "gsxV-oYLYFA",
@@ -1068,14 +1115,14 @@
       "published_date_in_export": "Nov 20, 2026",
       "visibility": "공개",
       "duration_sec": 24,
-      "views_28d": 2535,
-      "views_lifetime": 2538,
+      "views_28d": 2539,
+      "views_lifetime": 2541,
       "likes_28d": 116,
       "comments": 0,
-      "watch_hours_28d": 6.6831,
+      "watch_hours_28d": 6.698,
       "subscribers_gained_28d": 3,
-      "thumbnail_impressions_28d": 931,
-      "ctr_pct_28d": 1.18
+      "thumbnail_impressions_28d": 987,
+      "ctr_pct_28d": 1.22
     },
     {
       "video_id": "X4Lbs2-XQCo",
@@ -1091,8 +1138,8 @@
       "comments": 0,
       "watch_hours_28d": 2.1511,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 2293,
-      "ctr_pct_28d": 2.66
+      "thumbnail_impressions_28d": 2319,
+      "ctr_pct_28d": 2.63
     },
     {
       "video_id": "wuBfjuVbexY",
@@ -1108,9 +1155,8 @@
       "comments": 0,
       "watch_hours_28d": null,
       "subscribers_gained_28d": null,
-      "thumbnail_impressions_28d": 11,
-      "ctr_pct_28d": 0,
-      "note": "누적 조회수 0 (노출은 발생, CTR 0%)"
+      "thumbnail_impressions_28d": 14,
+      "ctr_pct_28d": 0
     },
     {
       "video_id": "q8MBbC8z4sc",
@@ -1120,14 +1166,14 @@
       "published_date_in_export": "Nov 20, 2026",
       "visibility": "공개",
       "duration_sec": 24,
-      "views_28d": 2028,
-      "views_lifetime": 2029,
+      "views_28d": 2030,
+      "views_lifetime": 2030,
       "likes_28d": 105,
       "comments": 2,
-      "watch_hours_28d": 4.1296,
+      "watch_hours_28d": 4.1325,
       "subscribers_gained_28d": 5,
-      "thumbnail_impressions_28d": 892,
-      "ctr_pct_28d": 1.23
+      "thumbnail_impressions_28d": 911,
+      "ctr_pct_28d": 1.21
     },
     {
       "video_id": "1cpVba66LRg",
@@ -1137,14 +1183,14 @@
       "published_date_in_export": "Nov 18, 2026",
       "visibility": "공개",
       "duration_sec": 48,
-      "views_28d": 1287,
+      "views_28d": 1290,
       "views_lifetime": 1290,
       "likes_28d": 16,
       "comments": 2,
-      "watch_hours_28d": 3.0003,
+      "watch_hours_28d": 3.0046,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 980,
-      "ctr_pct_28d": 2.96
+      "thumbnail_impressions_28d": 1018,
+      "ctr_pct_28d": 2.95
     },
     {
       "video_id": "hb7FVN9wMLM",
@@ -1160,8 +1206,8 @@
       "comments": 0,
       "watch_hours_28d": 2.3388,
       "subscribers_gained_28d": 2,
-      "thumbnail_impressions_28d": 146,
-      "ctr_pct_28d": 2.05
+      "thumbnail_impressions_28d": 148,
+      "ctr_pct_28d": 2.03
     },
     {
       "video_id": "Iaa34xii6Yg",
@@ -1171,14 +1217,14 @@
       "published_date_in_export": "Nov 17, 2026",
       "visibility": "공개",
       "duration_sec": 48,
-      "views_28d": 174,
-      "views_lifetime": 174,
+      "views_28d": 175,
+      "views_lifetime": 175,
       "likes_28d": 0,
       "comments": 0,
-      "watch_hours_28d": 0.1763,
+      "watch_hours_28d": 0.1768,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 1225,
-      "ctr_pct_28d": 1.14
+      "thumbnail_impressions_28d": 1232,
+      "ctr_pct_28d": 1.22
     },
     {
       "video_id": "IWeCTGzx-so",
@@ -1188,14 +1234,14 @@
       "published_date_in_export": "Nov 17, 2026",
       "visibility": "공개",
       "duration_sec": 48,
-      "views_28d": 1160,
-      "views_lifetime": 1161,
+      "views_28d": 1161,
+      "views_lifetime": 1162,
       "likes_28d": 10,
       "comments": 0,
-      "watch_hours_28d": 1.664,
+      "watch_hours_28d": 1.6642,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 1363,
-      "ctr_pct_28d": 4.18
+      "thumbnail_impressions_28d": 1382,
+      "ctr_pct_28d": 4.12
     },
     {
       "video_id": "g15-c22vowQ",
@@ -1211,7 +1257,7 @@
       "comments": 0,
       "watch_hours_28d": 0.2771,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 1088,
+      "thumbnail_impressions_28d": 1091,
       "ctr_pct_28d": 0.46
     },
     {
@@ -1222,14 +1268,14 @@
       "published_date_in_export": "Nov 15, 2026",
       "visibility": "공개",
       "duration_sec": 48,
-      "views_28d": 1095,
-      "views_lifetime": 1096,
+      "views_28d": 1098,
+      "views_lifetime": 1101,
       "likes_28d": 14,
       "comments": 1,
-      "watch_hours_28d": 1.5794,
+      "watch_hours_28d": 1.5883,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 3923,
-      "ctr_pct_28d": 1.96
+      "thumbnail_impressions_28d": 3974,
+      "ctr_pct_28d": 1.94
     },
     {
       "video_id": "GGhsmbf5FdI",
@@ -1245,8 +1291,8 @@
       "comments": 0,
       "watch_hours_28d": 1.5905,
       "subscribers_gained_28d": 2,
-      "thumbnail_impressions_28d": 960,
-      "ctr_pct_28d": 0.42
+      "thumbnail_impressions_28d": 964,
+      "ctr_pct_28d": 0.41
     },
     {
       "video_id": "TQtPbqwP0BE",
@@ -1256,14 +1302,14 @@
       "published_date_in_export": "Nov 13, 2026",
       "visibility": "공개",
       "duration_sec": 48,
-      "views_28d": 1301,
-      "views_lifetime": 1302,
+      "views_28d": 1302,
+      "views_lifetime": 1303,
       "likes_28d": 16,
       "comments": 2,
-      "watch_hours_28d": 2.0752,
+      "watch_hours_28d": 2.0758,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 1816,
-      "ctr_pct_28d": 1.49
+      "thumbnail_impressions_28d": 1822,
+      "ctr_pct_28d": 1.48
     },
     {
       "video_id": "PYaZSx6IYUQ",
@@ -1273,15 +1319,14 @@
       "published_date_in_export": "Nov 12, 2026",
       "visibility": "공개",
       "duration_sec": 48,
-      "views_28d": 0,
+      "views_28d": 1,
       "views_lifetime": 1,
       "likes_28d": 0,
       "comments": 0,
-      "watch_hours_28d": 0,
+      "watch_hours_28d": 0.0018,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 17,
-      "ctr_pct_28d": 0,
-      "note": "누적 조회수 1 (노출 17회, CTR 0%)"
+      "thumbnail_impressions_28d": 20,
+      "ctr_pct_28d": 5
     },
     {
       "video_id": "XJtOscn1YUM",
@@ -1297,8 +1342,8 @@
       "comments": 0,
       "watch_hours_28d": 1.8759,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 865,
-      "ctr_pct_28d": 3.93
+      "thumbnail_impressions_28d": 882,
+      "ctr_pct_28d": 3.85
     },
     {
       "video_id": "2bMJr9UKwAg",
@@ -1309,13 +1354,13 @@
       "visibility": "공개",
       "duration_sec": 48,
       "views_28d": 1042,
-      "views_lifetime": 1042,
+      "views_lifetime": 1043,
       "likes_28d": 10,
       "comments": 0,
       "watch_hours_28d": 1.2029,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 418,
-      "ctr_pct_28d": 3.35
+      "thumbnail_impressions_28d": 421,
+      "ctr_pct_28d": 3.33
     },
     {
       "video_id": "8iLNonx2yHI",
@@ -1331,7 +1376,7 @@
       "comments": 0,
       "watch_hours_28d": 4.2959,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 3620,
+      "thumbnail_impressions_28d": 3624,
       "ctr_pct_28d": 0.39
     },
     {
@@ -1343,12 +1388,12 @@
       "visibility": "공개",
       "duration_sec": 48,
       "views_28d": 1270,
-      "views_lifetime": 1270,
+      "views_lifetime": 1271,
       "likes_28d": 10,
       "comments": 0,
       "watch_hours_28d": 3.4704,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 937,
+      "thumbnail_impressions_28d": 939,
       "ctr_pct_28d": 2.77
     },
     {
@@ -1359,14 +1404,14 @@
       "published_date_in_export": "Nov 9, 2026",
       "visibility": "공개",
       "duration_sec": 48,
-      "views_28d": 1399,
-      "views_lifetime": 1402,
+      "views_28d": 1404,
+      "views_lifetime": 1406,
       "likes_28d": 33,
       "comments": 2,
-      "watch_hours_28d": 3.0375,
+      "watch_hours_28d": 3.0636,
       "subscribers_gained_28d": 1,
-      "thumbnail_impressions_28d": 4714,
-      "ctr_pct_28d": 5.01
+      "thumbnail_impressions_28d": 4754,
+      "ctr_pct_28d": 5.07
     },
     {
       "video_id": "x25Nqo8l_lY",
@@ -1376,14 +1421,14 @@
       "published_date_in_export": "Nov 8, 2026",
       "visibility": "공개",
       "duration_sec": 48,
-      "views_28d": 1098,
+      "views_28d": 1100,
       "views_lifetime": 1100,
       "likes_28d": 10,
       "comments": 0,
-      "watch_hours_28d": 1.8244,
+      "watch_hours_28d": 1.8287,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 676,
-      "ctr_pct_28d": 1.04
+      "thumbnail_impressions_28d": 683,
+      "ctr_pct_28d": 1.17
     },
     {
       "video_id": "dL14mcoCoVw",
@@ -1399,8 +1444,8 @@
       "comments": 0,
       "watch_hours_28d": 1.3126,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 480,
-      "ctr_pct_28d": 2.08
+      "thumbnail_impressions_28d": 487,
+      "ctr_pct_28d": 2.05
     },
     {
       "video_id": "LEaP_taVtPU",
@@ -1410,13 +1455,13 @@
       "published_date_in_export": "Nov 8, 2026",
       "visibility": "공개",
       "duration_sec": 48,
-      "views_28d": 1831,
-      "views_lifetime": 1831,
+      "views_28d": 1832,
+      "views_lifetime": 1832,
       "likes_28d": 8,
       "comments": 0,
-      "watch_hours_28d": 3.8517,
+      "watch_hours_28d": 3.8578,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 10500,
+      "thumbnail_impressions_28d": 10508,
       "ctr_pct_28d": 1.7
     },
     {
@@ -1433,7 +1478,7 @@
       "comments": 0,
       "watch_hours_28d": 1.15,
       "subscribers_gained_28d": 3,
-      "thumbnail_impressions_28d": 6395,
+      "thumbnail_impressions_28d": 6405,
       "ctr_pct_28d": 0.08
     },
     {
@@ -1450,8 +1495,8 @@
       "comments": 0,
       "watch_hours_28d": 2.9122,
       "subscribers_gained_28d": 2,
-      "thumbnail_impressions_28d": 296,
-      "ctr_pct_28d": 2.7
+      "thumbnail_impressions_28d": 300,
+      "ctr_pct_28d": 2.67
     },
     {
       "video_id": "-1oRCHuJz2k",
@@ -1467,7 +1512,7 @@
       "comments": 0,
       "watch_hours_28d": 2.0737,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 3631,
+      "thumbnail_impressions_28d": 3635,
       "ctr_pct_28d": 0.94
     },
     {
@@ -1484,8 +1529,8 @@
       "comments": 0,
       "watch_hours_28d": 4.46,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 4166,
-      "ctr_pct_28d": 2.64
+      "thumbnail_impressions_28d": 4180,
+      "ctr_pct_28d": 2.63
     },
     {
       "video_id": "a-sUS2t9gWQ",
@@ -1501,7 +1546,7 @@
       "comments": 1,
       "watch_hours_28d": 3.1722,
       "subscribers_gained_28d": 1,
-      "thumbnail_impressions_28d": 1235,
+      "thumbnail_impressions_28d": 1239,
       "ctr_pct_28d": 0.4
     },
     {
@@ -1518,8 +1563,8 @@
       "comments": 0,
       "watch_hours_28d": 0.346,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 1816,
-      "ctr_pct_28d": 1.38
+      "thumbnail_impressions_28d": 1823,
+      "ctr_pct_28d": 1.37
     },
     {
       "video_id": "9_go_g5ynfY",
@@ -1530,12 +1575,12 @@
       "visibility": "공개",
       "duration_sec": 48,
       "views_28d": 662,
-      "views_lifetime": 662,
+      "views_lifetime": 663,
       "likes_28d": 17,
       "comments": 0,
       "watch_hours_28d": 1.2699,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 4667,
+      "thumbnail_impressions_28d": 4676,
       "ctr_pct_28d": 0.49
     },
     {
@@ -1552,7 +1597,7 @@
       "comments": 0,
       "watch_hours_28d": 1.2178,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 733,
+      "thumbnail_impressions_28d": 736,
       "ctr_pct_28d": 1.36
     },
     {
@@ -1569,7 +1614,7 @@
       "comments": 0,
       "watch_hours_28d": 3.9916,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 2726,
+      "thumbnail_impressions_28d": 2729,
       "ctr_pct_28d": 1.32
     },
     {
@@ -1580,14 +1625,14 @@
       "published_date_in_export": "Nov 2, 2026",
       "visibility": "공개",
       "duration_sec": 48,
-      "views_28d": 418,
-      "views_lifetime": 419,
+      "views_28d": 419,
+      "views_lifetime": 421,
       "likes_28d": 20,
       "comments": 2,
-      "watch_hours_28d": 1.1641,
+      "watch_hours_28d": 1.1757,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 1181,
-      "ctr_pct_28d": 2.37
+      "thumbnail_impressions_28d": 1185,
+      "ctr_pct_28d": 2.45
     },
     {
       "video_id": "xPyGBM5f65U",
@@ -1603,8 +1648,8 @@
       "comments": 0,
       "watch_hours_28d": 2.2931,
       "subscribers_gained_28d": 1,
-      "thumbnail_impressions_28d": 411,
-      "ctr_pct_28d": 1.46
+      "thumbnail_impressions_28d": 413,
+      "ctr_pct_28d": 1.45
     },
     {
       "video_id": "grufbNmsaZI",
@@ -1614,14 +1659,14 @@
       "published_date_in_export": "Oct 31, 2026",
       "visibility": "공개",
       "duration_sec": 48,
-      "views_28d": 1486,
-      "views_lifetime": 1486,
+      "views_28d": 1487,
+      "views_lifetime": 1487,
       "likes_28d": 10,
       "comments": 0,
-      "watch_hours_28d": 2.4307,
+      "watch_hours_28d": 2.4313,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 4009,
-      "ctr_pct_28d": 2
+      "thumbnail_impressions_28d": 4012,
+      "ctr_pct_28d": 1.99
     },
     {
       "video_id": "IsOMKiSPl2w",
@@ -1637,7 +1682,7 @@
       "comments": 0,
       "watch_hours_28d": 1.6689,
       "subscribers_gained_28d": 1,
-      "thumbnail_impressions_28d": 1649,
+      "thumbnail_impressions_28d": 1651,
       "ctr_pct_28d": 1.94
     },
     {
@@ -1654,12 +1699,12 @@
       "comments": 0,
       "watch_hours_28d": 2.2599,
       "subscribers_gained_28d": 0,
-      "thumbnail_impressions_28d": 2489,
-      "ctr_pct_28d": 4.26
+      "thumbnail_impressions_28d": 2500,
+      "ctr_pct_28d": 4.24
     }
   ],
   "notes": {
-    "views_28d_vs_views_lifetime": "views_28d = 지난 28일(2026-10-30~11-26) 조회수(고급 모드 내보내기), views_lifetime = 콘텐츠 목록의 누적 조회수(2026-11-28 07:0x 수집 시점).",
+    "views_28d_vs_views_lifetime": "views_28d = 지난 28일(2026-10-31~11-27) 조회수(고급 모드 내보내기), views_lifetime = 콘텐츠 목록의 누적 조회수(2026-11-29 07:1x 수집 시점).",
     "likes_28d": "지난 28일 동안 발생한 좋아요 수(내보내기). 누적 좋아요와 다를 수 있음.",
     "comments": "콘텐츠 목록의 댓글 수(누적, 수집 시점).",
     "not_included": "롱폼 동영상·재생목록 분석, 수익 창출 데이터, 시청 지속 그래프(개별 영상의 구간별 유지율)는 수집 범위에서 제외."
